@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zooniverse</title>
+<meta name="description" content="Katalog flora dan fauna, peta zona, dan informasi kunjungan Zooniverse.">
+<link rel="stylesheet" href="css/tailwind.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<button data-a="skip" class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-white focus:p-3">Lewati ke konten</button>
+<header class="sticky top-0 z-40 border-b border-bd bg-white">
+ <div class="mx-auto flex h-16 max-w-[1280px] items-center justify-between px-5 md:px-10">
+  <a href="#beranda" id="lg" class="fh flex items-center gap-2 text-xl font-semibold text-g9"></a>
+  <nav id="nv" aria-label="Menu utama" class="hidden items-center gap-8 text-sm font-medium md:flex"></nav>
+  <div class="flex gap-1"><button data-a="srch" id="b1" aria-label="Cari spesies" class="rounded-lg p-2 text-g9 hover:bg-g1"></button><button data-a="menu" id="b2" aria-label="Buka menu" class="rounded-lg p-2 text-g9 hover:bg-g1 md:hidden"></button></div>
+ </div>
+ <nav id="mm" hidden aria-label="Menu utama seluler" class="flex-col border-t border-bd bg-white px-5 py-2 md:hidden"></nav>
+ <form id="sf" data-sf hidden class="border-t border-bd bg-white px-5 py-3 md:px-10"><input name="q" aria-label="Cari spesies" placeholder="Cari harimau, anggrek, komodo..." class="mx-auto block w-full max-w-[1280px] rounded-lg border border-bd px-4 py-2"></form>
+ <div id="ob" hidden role="status" class="bg-y1 px-5 py-2 text-sm text-tx"><div class="mx-auto flex max-w-[1280px] items-center justify-between gap-3"><span>Koneksi sedang lambat atau terputus. Sebagian gambar dan data mungkin belum tampil.</span><button data-a="ob" class="underline">Tutup</button></div></div>
+</header>
+<main id="app" tabindex="-1" class="min-h-[70vh] outline-none"></main>
+<div id="md"></div>
+<div id="ts" class="fixed bottom-5 right-5 z-[60] flex max-w-sm flex-col gap-2" aria-live="polite"></div>
+<footer class="bg-g9 text-white">
+ <div class="mx-auto grid max-w-[1280px] gap-10 px-5 py-14 sm:grid-cols-2 md:grid-cols-4 md:px-10">
+  <div><p class="fh text-xl font-semibold text-white">Zooniverse</p><p class="mt-3 text-sm text-white/85">Ruang belajar flora & fauna Indonesia. Kenali, pahami, dan ikut melindungi.</p></div>
+  <div><h2 class="text-base font-semibold text-y5">Jelajahi</h2><ul class="mt-3 space-y-2 text-sm text-white/85"><li><a class="hover:underline" href="#beranda">Beranda</a></li><li><a class="hover:underline" href="#eksplorasi">Eksplorasi Flora & Fauna</a></li><li><a class="hover:underline" href="#peta">Peta Zona</a></li><li><a class="hover:underline" href="#zooquest">ZooQuest</a></li></ul></div>
+  <div><h2 class="text-base font-semibold text-y5">Informasi</h2><ul class="mt-3 space-y-2 text-sm text-white/85"><li><a class="hover:underline" href="#konservasi">Konservasi & Glosarium</a></li><li><a class="hover:underline" href="#cerita">Cerita & Fakta</a></li><li><a class="hover:underline" href="#kunjungan">Info Kunjungan</a></li><li><a class="hover:underline" href="#konservasi-glosarium">Glosarium</a></li><li><button data-a="md" class="hover:underline">Panduan Singkat</button></li></ul></div>
+  <div><h2 class="text-base font-semibold text-y5">Kontak</h2><p class="mt-3 text-sm text-white/85">Jl. Alam Lestari No. 1, Yogyakarta<br>(0274) 555 012 · halo@zooniverse.id</p><p class="mt-3 text-sm text-white/85">Sen-Jum 08.00-16.00 WIB<br>Sab-Min / Libur 08.00-17.00 WIB</p><p class="mt-3 text-sm text-white/85">Instagram · YouTube · Facebook</p></div>
+ </div>
+ <div class="border-t border-white/20 px-5 py-5 text-center text-sm text-white/85">© 2026 Zooniverse · Proyek Tugas Akhir Desain Front-End, UTY<br>Foto dimuat dari Wikipedia dan Wikimedia Commons, sesuai lisensi masing-masing.</div>
+</footer>
+<script src="js/fotos.js"></script>
+<script src="js/data.js"></script>
+<script src="js/components.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

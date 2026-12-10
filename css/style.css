@@ -1,0 +1,27 @@
+/* CSS tambahan di luar Tailwind: font lokal, tipografi dasar, fokus, animasi. */
+
+/* Font disimpan di assets/fonts supaya situs tetap rapi tanpa internet. */
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(../assets/fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(../assets/fonts/inter-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:600;font-display:swap;src:url(../assets/fonts/poppins-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:700;font-display:swap;src:url(../assets/fonts/poppins-latin-700-normal.woff2) format("woff2")}
+
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:#FAFAF5;color:#1C2B24}
+
+/* Judul memakai Poppins dan hijau tua. Kelas Tailwind (mis. text-white) tetap menang. */
+h1,h2,h3,h4,.fh{font-family:Poppins,system-ui,sans-serif;color:#14452F}
+
+/* Cincin fokus yang jelas untuk pengguna keyboard. */
+:focus-visible{outline:3px solid #D9A441;outline-offset:2px}
+
+/* Transisi halus saat berpindah halaman. */
+.fade{animation:fade .25s ease}
+@keyframes fade{from{opacity:0}}
+
+/* Kerangka pemuatan (skeleton) di halaman Eksplorasi. */
+.sk{background:linear-gradient(90deg,#e8ece9 25%,#f4f6f4 50%,#e8ece9 75%);background-size:200% 100%;animation:sk 1.2s infinite}
+@keyframes sk{to{background-position:-200% 0}}
+
+/* Hormati pengguna yang mematikan animasi di sistemnya. */
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

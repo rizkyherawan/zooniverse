@@ -1,0 +1,14 @@
+{
+  "name": "zooniverse",
+  "version": "1.0.0",
+  "description": "Website informasi flora dan fauna Zooniverse (HTML, Tailwind CSS, JavaScript)",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i src/tailwind.input.css -o css/tailwind.css --minify",
+    "watch:css": "tailwindcss -c tailwind.config.js -i src/tailwind.input.css -o css/tailwind.css --watch",
+    "foto": "python tools/ambil-foto.py"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
