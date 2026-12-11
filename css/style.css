@@ -25,3 +25,23 @@ h1,h2,h3,h4,.fh{font-family:Poppins,system-ui,sans-serif;color:#14452F}
 
 /* Hormati pengguna yang mematikan animasi di sistemnya. */
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Peta zona: interaksi pada zona, fasilitas, dan rute. */
+.zone{cursor:pointer;outline:none;transition:opacity .25s}
+.zone .zs{transition:stroke .2s,stroke-width .2s;filter:drop-shadow(0 3px 4px rgba(20,69,47,.22))}
+.zone:hover .zs,.zone:focus-visible .zs{stroke:#D9A441;stroke-width:6}
+.has-sel .zone[data-sel="0"]{opacity:.5}
+.zone[data-sel="1"] .zs{stroke:#14452F;stroke-width:6}
+.zone[data-sel="1"] .zpin{animation:pinbob 1.4s ease-in-out infinite}
+@keyframes pinbob{50%{transform:translateY(-6px)}}
+.fac .fb{transition:transform .15s;transform-box:fill-box;transform-origin:center}
+.fac:hover .fb{transform:scale(1.2)}
+.fpulse{display:none;transform-box:fill-box;transform-origin:center}
+.fac.pulse .fpulse{display:block;animation:pulse 1.2s ease-out 3}
+.here{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-out infinite}
+@keyframes pulse{from{transform:scale(.6);opacity:.9}to{transform:scale(2.4);opacity:0}}
+.rt{animation:dash 1s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-14}}
+svg[data-f="zona"] .fac{display:none}
+svg[data-f="fasilitas"] .zpin{display:none}
+svg[data-f="fasilitas"] .zone{opacity:.55}

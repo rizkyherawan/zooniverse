@@ -10,7 +10,8 @@ css/tailwind.css      hasil build Tailwind (sudah jadi, tidak perlu diedit)
 css/style.css         CSS tambahan: font lokal, fokus, animasi
 js/fotos.js           daftar foto lokal (diisi oleh tools/ambil-foto.py)
 js/data.js            data spesies, zona, fasilitas, jadwal, artikel
-js/components.js      kartu, breadcrumb, peta SVG, pemuat foto
+js/components.js      kartu, breadcrumb, ikon, pemuat foto
+js/peta.js            peta zona ilustratif (SVG), zoom, geser, rute
 js/pages.js           semua halaman dan kuis
 js/app.js             tombol, event, router, inisialisasi
 assets/fonts/         Inter dan Poppins
@@ -18,6 +19,18 @@ assets/img/           tempat foto spesies
 tools/                skrip pengunduh foto
 tailwind.config.js    warna dan pengaturan Tailwind
 ```
+
+## Peta Zona
+
+Petanya digambar lewat kode (SVG), jadi tajam di ukuran berapa pun dan tidak butuh berkas gambar. Isinya jalur dengan plaza, danau, enam zona dengan ikon satwa masing-masing, kubah burung, kebun bunga, dan enam fasilitas berkode warna.
+
+- Klik zona (di peta atau di daftar) untuk melihat ringkasan, spesies, dan rute dari pintu masuk. Klik lagi untuk membatalkan.
+- Tombol + dan - mengatur zoom, tombol bingkai mengembalikan tampilan penuh. Peta bisa digeser dengan menyeret, dan Ctrl + roda mouse (atau cubit di trackpad) juga memperbesar.
+- Tab Fasilitas menampilkan daftar fasilitas, dan mengklik salah satunya membawa peta ke lokasinya. Chip di legenda menyembunyikan atau menampilkan tiap jenis fasilitas.
+- Tombol unduh menyimpan peta sebagai SVG. Tombol layar penuh membuka peta satu layar.
+- Alamat `#peta-primata` dan sejenisnya langsung membuka peta dengan zona itu terpilih.
+
+Letak zona, jalur, dan fasilitas ada di `js/peta.js` (objek `ZG`, `PT`) dan `js/data.js` (daftar `FAC`). Ubah angkanya, lalu muat ulang halaman.
 
 ## Membuka di komputer
 
