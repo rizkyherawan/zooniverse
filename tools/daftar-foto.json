@@ -2,14 +2,52 @@
  "harimau-sumatera": [
   "Sumatran tiger"
  ],
+ "macan-tutul-jawa": [
+  "Javan leopard"
+ ],
+ "macan-dahan-sunda": [
+  "Sunda clouded leopard"
+ ],
+ "beruang-madu": [
+  "Sun bear"
+ ],
  "orangutan-kalimantan": [
   "Bornean orangutan"
+ ],
+ "orangutan-sumatera": [
+  "Sumatran orangutan"
+ ],
+ "owa-jawa": [
+  "Javan gibbon"
+ ],
+ "bekantan": [
+  "Proboscis monkey"
+ ],
+ "tarsius": [
+  "Spectral tarsier",
+  "Tarsier"
  ],
  "gajah-sumatera": [
   "Sumatran elephant"
  ],
- "komodo": [
-  "Komodo dragon"
+ "badak-jawa": [
+  "Javan rhinoceros"
+ ],
+ "badak-sumatera": [
+  "Sumatran rhinoceros"
+ ],
+ "anoa": [
+  "Lowland anoa"
+ ],
+ "babirusa": [
+  "Babirusa"
+ ],
+ "tapir-asia": [
+  "Malayan tapir"
+ ],
+ "trenggiling": [
+  "Sunda pangolin",
+  "Pangolin"
  ],
  "merak-hijau": [
   "Green peafowl"
@@ -17,27 +55,39 @@
  "burung-enggang": [
   "Rhinoceros hornbill"
  ],
+ "rangkong-gading": [
+  "Helmeted hornbill",
+  "Rhinoplax vigil"
+ ],
  "elang-jawa": [
   "Javan hawk-eagle"
  ],
- "trenggiling": [
-  "Sunda pangolin"
+ "cenderawasih-besar": [
+  "Greater bird-of-paradise"
  ],
- "tarsius": [
-  "Spectral tarsier"
+ "jalak-bali": [
+  "Bali myna"
  ],
- "bunga-bangkai": [
-  "Amorphophallus titanum"
+ "kakatua-jambul-kuning": [
+  "Yellow-crested cockatoo"
  ],
- "anggrek-bulan": [
-  "Phalaenopsis amabilis"
+ "kasuari-gelambir-ganda": [
+  "Southern cassowary"
  ],
- "kantong-semar": [
-  "Nepenthes rafflesiana",
-  "Nepenthes"
+ "komodo": [
+  "Komodo dragon"
  ],
- "rafflesia-arnoldii": [
-  "Rafflesia arnoldii"
+ "buaya-muara": [
+  "Saltwater crocodile"
+ ],
+ "sanca-kembang": [
+  "Reticulated python"
+ ],
+ "kobra-raja": [
+  "King cobra"
+ ],
+ "penyu-hijau": [
+  "Green sea turtle"
  ],
  "katak-merah": [
   "Bleeding toad",
@@ -47,13 +97,92 @@
   "Rhacophorus reinwardtii",
   "Reinwardt's flying frog"
  ],
+ "katak-tanduk-malaya": [
+  "Malayan horned frog",
+  "Megophrys nasuta"
+ ],
+ "katak-pohon-raksasa": [
+  "White-lipped tree frog",
+  "Litoria infrafrenata"
+ ],
  "arwana-asia": [
   "Asian arowana",
   "Scleropages formosus"
  ],
+ "raja-laut": [
+  "Indonesian coelacanth",
+  "Latimeria menadoensis"
+ ],
+ "hiu-paus": [
+  "Whale shark"
+ ],
  "kupu-sayap-burung": [
   "Troides helena",
   "Common birdwing"
+ ],
+ "kupu-raja-brooke": [
+  "Rajah Brooke's birdwing",
+  "Trogonoptera brookiana"
+ ],
+ "ngengat-atlas": [
+  "Attacus atlas",
+  "Atlas moth"
+ ],
+ "kepiting-kenari": [
+  "Coconut crab"
+ ],
+ "bunga-bangkai": [
+  "Amorphophallus titanum"
+ ],
+ "rafflesia-arnoldii": [
+  "Rafflesia arnoldii"
+ ],
+ "rafflesia-patma": [
+  "Rafflesia patma"
+ ],
+ "anggrek-bulan": [
+  "Phalaenopsis amabilis"
+ ],
+ "anggrek-hitam": [
+  "Coelogyne pandurata"
+ ],
+ "anggrek-macan": [
+  "Grammatophyllum speciosum"
+ ],
+ "kantong-semar": [
+  "Nepenthes rafflesiana",
+  "Nepenthes"
+ ],
+ "edelweis-jawa": [
+  "Anaphalis javanica"
+ ],
+ "jati": [
+  "Teak"
+ ],
+ "ulin": [
+  "Eusideroxylon zwageri",
+  "Borneo ironwood"
+ ],
+ "bakau": [
+  "Rhizophora mucronata"
+ ],
+ "cendana": [
+  "Santalum album",
+  "Sandalwood"
+ ],
+ "pala": [
+  "Myristica fragrans",
+  "Nutmeg"
+ ],
+ "cengkeh": [
+  "Clove",
+  "Syzygium aromaticum"
+ ],
+ "melati": [
+  "Jasminum sambac"
+ ],
+ "pinus-sumatera": [
+  "Pinus merkusii"
  ],
  "hutan": [
   "Tropical rainforest"

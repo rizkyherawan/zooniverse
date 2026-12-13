@@ -10,7 +10,8 @@ html{scroll-behavior:smooth}
 body{font-family:Inter,system-ui,sans-serif;background:#FAFAF5;color:#1C2B24}
 
 /* Judul memakai Poppins dan hijau tua. Kelas Tailwind (mis. text-white) tetap menang. */
-h1,h2,h3,h4,.fh{font-family:Poppins,system-ui,sans-serif;color:#14452F}
+h1,h2,h3,h4,.fh{font-family:Poppins,system-ui,sans-serif}
+:where(h1,h2,h3,h4,.fh){color:#14452F}
 
 /* Cincin fokus yang jelas untuk pengguna keyboard. */
 :focus-visible{outline:3px solid #D9A441;outline-offset:2px}
@@ -45,3 +46,8 @@ h1,h2,h3,h4,.fh{font-family:Poppins,system-ui,sans-serif;color:#14452F}
 svg[data-f="zona"] .fac{display:none}
 svg[data-f="fasilitas"] .zpin{display:none}
 svg[data-f="fasilitas"] .zone{opacity:.55}
+
+/* Peta: riak danau dan aliran sungai. */
+.rip{transform-box:fill-box;transform-origin:center;animation:rip 3.6s ease-out infinite}
+@keyframes rip{from{transform:scale(.5);opacity:.85}to{transform:scale(1.7);opacity:0}}
+.flow{animation:dash 1.6s linear infinite}

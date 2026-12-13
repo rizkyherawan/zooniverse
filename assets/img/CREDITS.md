@@ -1,0 +1,226 @@
+# Kredit foto
+
+Foto berasal dari Wikipedia dan Wikimedia Commons. Tiap foto memakai lisensi masing-masing, cek tautan di bawah sebelum dipakai di luar tugas ini.
+
+- harimau-sumatera-1.jpg: Sumatran_Tiger_Berlin_Tierpark.jpg, oleh Captain Herbert, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ASumatran_Tiger_Berlin_Tierpark.jpg
+- harimau-sumatera-2.jpg: Beautiful Sumatran Tiger Cub (9711349588).jpg, oleh Steve Wilson - over 6 million views Thanks !! from Chester, UK, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3ABeautiful_Sumatran_Tiger_Cub_%289711349588%29.jpg
+- harimau-sumatera-3.jpg: Male Sumatran Tiger.jpg, oleh Seasoned Wedge, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AMale_Sumatran_Tiger.jpg
+- harimau-sumatera-4.jpg: Sumatran Tiger Berlin Tierpark.jpg, oleh Captain Herbert, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ASumatran_Tiger_Berlin_Tierpark.jpg
+- macan-tutul-jawa-1.jpg: Panthera_pardus_close_up-2.jpg, oleh Panthera_pardus_close_up.jpg: tropicaLiving
+- macan-tutul-jawa-2.jpg: Cat03.jpg, oleh Fir0002, lisensi GFDL 1.2. https://commons.wikimedia.org/wiki/File%3ACat03.jpg
+- macan-tutul-jawa-3.jpg: Panthera pardus close up-2.jpg, oleh Panthera_pardus_close_up.jpg: tropicaLiving
+- macan-tutul-jawa-4.jpg: Panthera pardus melas 02 MWNH 792.jpg, oleh Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3APanthera_pardus_melas_02_MWNH_792.jpg
+- macan-dahan-sunda-1.jpg: Borneo_clouded_leopard.jpg, oleh www.photosbypaulo.com, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ABorneo_clouded_leopard.jpg
+- macan-dahan-sunda-2.jpg: Borneo clouded leopard.jpg, oleh www.photosbypaulo.com, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ABorneo_clouded_leopard.jpg
+- macan-dahan-sunda-3.jpg: Cat03.jpg, oleh Fir0002, lisensi GFDL 1.2. https://commons.wikimedia.org/wiki/File%3ACat03.jpg
+- macan-dahan-sunda-4.jpg: Pl9 rimau dahan(jardine).jpg, oleh eng. for W.H. Lizars, from Horsfield (1825) relating to a Sumatran specimen held by Stamford Raffles. scan taken from personal copy of 2nd printing (1837) of Jardine, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3APl9_rimau_dahan%28jardine%29.jpg
+- beruang-madu-1.jpg: Sun-bear.jpg, oleh Rushenb, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ASun-bear.jpg
+- beruang-madu-2.jpg: Sepilok Sabah BSBCC-photos-of-the bears-01.jpg, oleh CEphoto, Uwe Aranas, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ASepilok_Sabah_BSBCC-photos-of-the_bears-01.jpg
+- beruang-madu-3.jpg: Spectacled bear (1829).jpg, oleh G. Cuvier, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3ASpectacled_bear_%281829%29.jpg
+- beruang-madu-4.jpg: Sun bear climbing.jpg, oleh Mhdmzml, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ASun_bear_climbing.jpg
+- orangutan-kalimantan-1.jpg: Tanjung_Puting30477.jpg, oleh Nanosanchez, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ATanjung_Puting30477.jpg
+- orangutan-kalimantan-2.jpg: Bornean Orangutan in nest.jpg, oleh Joeavison1, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ABornean_Orangutan_in_nest.jpg
+- orangutan-kalimantan-3.jpg: Bornean orangutan (Pongo pygmaeus), Tanjung Putting National Park 04.jpg, oleh Thomas Fuhrmann, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ABornean_orangutan_%28Pongo_pygmaeus%29%2C_Tanjung_Putting_National_Park_04.jpg
+- orangutan-kalimantan-4.jpg: Bornean orangutan (Pongo pygmaeus), Tanjung Putting National Park 14.jpg, oleh Thomas Fuhrmann, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ABornean_orangutan_%28Pongo_pygmaeus%29%2C_Tanjung_Putting_National_Park_14.jpg
+- orangutan-sumatera-1.jpg: Sumatra-Orang-Utan_im_Pongoland.jpg, oleh Fiver, der Hellseher, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ASumatra-Orang-Utan_im_Pongoland.jpg
+- orangutan-sumatera-2.jpg: Orangutan sumatrzański – Sumatran orangutan – Pongo abelii.jpg, oleh Krigore, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AOrangutan_sumatrza%C5%84ski_%E2%80%93_Sumatran_orangutan_%E2%80%93_Pongo_abelii.jpg
+- orangutan-sumatera-3.jpg: Orangutan and infant Sumatra.jpg, oleh Anton Leddin, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AOrangutan_and_infant_Sumatra.jpg
+- orangutan-sumatera-4.jpg: OrangutansitSDZoo07.jpg, oleh Nehrams2020, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AOrangutansitSDZoo07.jpg
+- owa-jawa-1.jpg: Moloch-20210525-Ctb.jpg, oleh Hamas Fathani, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AMoloch-20210525-Ctb.jpg
+- owa-jawa-2.png: Silvery Gibbon area.png, oleh Chermundy, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ASilvery_Gibbon_area.png
+- bekantan-1.jpg: Proboscis_Monkey_in_Borneo.jpg, oleh David Dennis, lisensi CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File%3AProboscis_Monkey_in_Borneo.jpg
+- bekantan-2.jpg: Proboscis Monkey in Borneo.jpg, oleh David Dennis, lisensi CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File%3AProboscis_Monkey_in_Borneo.jpg
+- bekantan-3.jpg: Proboscis monkey (Nasalis larvatus) juvenile Labuk Bay.jpg, oleh Charles J. Sharp, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AProboscis_monkey_%28Nasalis_larvatus%29_juvenile_Labuk_Bay.jpg
+- bekantan-4.jpg: Proboscis monkey (Nasalis larvatus) male head.jpg, oleh Charles J. Sharp, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AProboscis_monkey_%28Nasalis_larvatus%29_male_head.jpg
+- tarsius-1.jpg: Tarsius_tarsier_Tandurusa_zoo.JPG, oleh Sakurai Midori, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ATarsius_tarsier_Tandurusa_zoo.JPG
+- tarsius-2.jpg: Em - Tarsius tarsier - 3.jpg, oleh Emőke Dénes, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AEm_-_Tarsius_tarsier_-_3.jpg
+- tarsius-3.jpg: Tarsius tarsier Tandurusa zoo.JPG, oleh Sakurai Midori, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ATarsius_tarsier_Tandurusa_zoo.JPG
+- gajah-sumatera-1.jpg: Elephant_Sumatra_ProfilG.jpg, oleh Léodras, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AElephant_Sumatra_ProfilG.jpg
+- gajah-sumatera-2.jpg: Elephant Sumatra ProfilG.jpg, oleh Léodras, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AElephant_Sumatra_ProfilG.jpg
+- gajah-sumatera-3.jpg: Three elephants in a show in Taman Safari, Bogor, Indonesia.jpg, oleh User: (WT-shared) Jussir at  wts wikivoyage, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3AThree_elephants_in_a_show_in_Taman_Safari%2C_Bogor%2C_Indonesia.jpg
+- gajah-sumatera-4.jpg: Bayi gajah Sumatera di Taman Nasional Tesso Nilo.jpg, oleh Afrianto silalahi, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ABayi_gajah_Sumatera_di_Taman_Nasional_Tesso_Nilo.jpg
+- badak-jawa-1.jpg: Rhinoceros_sondaicus_in_London_Zoo.jpg, oleh T.Dixon. The Zoological Society of London, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3ARhinoceros_sondaicus_in_London_Zoo.jpg
+- badak-jawa-2.jpg: Dead Javan Rhino.jpg, oleh Charles te Mechelen, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3ADead_Javan_Rhino.jpg
+- badak-jawa-3.jpg: JavanRhino-PeterMaas-NaturalisLeiden.jpg, oleh Peter Maas, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AJavanRhino-PeterMaas-NaturalisLeiden.jpg
+- badak-jawa-4.jpg: Javan Rhino 1900.jpg, oleh Unknown authorUnknown author, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3AJavan_Rhino_1900.jpg
+- badak-sumatera-1.jpg: Sumatran_Rhinoceros_at_Sumatran_Rhino_Sanctuary_Lampung_Indonesia_2013.JPG, oleh 26Isabella, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ASumatran_Rhinoceros_at_Sumatran_Rhino_Sanctuary_Lampung_Indonesia_2013.JPG
+- badak-sumatera-2.jpg: Sumatran Rhinoceros Way Kambas 2008.jpg, oleh Willem v Strien, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3ASumatran_Rhinoceros_Way_Kambas_2008.jpg
+- badak-sumatera-3.jpg: Sumatran Rhinoceros at Sumatran Rhino Sanctuary Lampung Indonesia 2013.JPG, oleh 26Isabella, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ASumatran_Rhinoceros_at_Sumatran_Rhino_Sanctuary_Lampung_Indonesia_2013.JPG
+- badak-sumatera-4.jpg: Sumatran rhinoceros four days old.jpg, oleh International  Rhino Foundation, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3ASumatran_rhinoceros_four_days_old.jpg
+- anoa-1.jpg: Anoa_Bubalus_depressicornis_Surabaya_Zoo.jpg, oleh Sakurai Midori, lisensi CC BY 3.0. https://commons.wikimedia.org/wiki/File%3AAnoa_Bubalus_depressicornis_Surabaya_Zoo.jpg
+- anoa-2.jpg: Lowland Anoa.JPG, oleh Bluemoose at English Wikipedia, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ALowland_Anoa.JPG
+- anoa-3.jpg: Anoa Bubalus depressicornis Surabaya Zoo.jpg, oleh Sakurai Midori, lisensi CC BY 3.0. https://commons.wikimedia.org/wiki/File%3AAnoa_Bubalus_depressicornis_Surabaya_Zoo.jpg
+- babirusa-1.jpg: Hirscheber1a.jpg, oleh Masteraah at German Wikipedia, lisensi CC BY-SA 2.0 de. https://commons.wikimedia.org/wiki/File%3AHirscheber1a.jpg
+- babirusa-2.jpg: Babirusa (29411754088).jpg, oleh HarshLight from San Jose, CA, USA, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3ABabirusa_%2829411754088%29.jpg
+- babirusa-3.jpg: Babyrousa togeanensis.jpg, oleh Mangkau Zulkifli, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ABabyrousa_togeanensis.jpg
+- babirusa-4.jpg: Babyrousa celebensis - Crane.jpg, oleh Didier Descouens, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ABabyrousa_celebensis_-_Crane.jpg
+- tapir-asia-1.jpg: Schabrackentapir_Tapirus_indicus_Tiergarten-Nuernberg-1.jpg, oleh Rufus46, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ASchabrackentapir_Tapirus_indicus_Tiergarten-Nuernberg-1.jpg
+- tapir-asia-2.jpg: Malayan Tapir (Tapirus indicus) (8729168612).jpg, oleh Bernard DUPONT from FRANCE, lisensi CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File%3AMalayan_Tapir_%28Tapirus_indicus%29_%288729168612%29.jpg
+- tapir-asia-3.png: Malayan Tapir area.png, oleh Chermundy, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AMalayan_Tapir_area.png
+- tapir-asia-4.jpg: Princess Tapir sleeping.JPG, oleh Sasha Kopf, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3APrincess_Tapir_sleeping.JPG
+- trenggiling-1.jpg: Pangolin_borneo.jpg, oleh Piekfrosch at German Wikipedia
+- trenggiling-2.jpg: Sunda Pangolin Trenggiling jawa.jpg, oleh Ari hidayat99, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ASunda_Pangolin_Trenggiling_jawa.jpg
+- trenggiling-3.png: Sunda Pangolin area.png, oleh Chermundy, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ASunda_Pangolin_area.png
+- trenggiling-4.jpg: Pangolin borneo.jpg, oleh Piekfrosch at German Wikipedia
+- merak-hijau-1.jpg: Javan_Green_Peafowl_in_Baluran_National_Park.jpg, oleh Panji Gusti Akbar, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AJavan_Green_Peafowl_in_Baluran_National_Park.jpg
+- merak-hijau-2.jpg: Green Peafowl.jpg, oleh Ron Knight, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3AGreen_Peafowl.jpg
+- merak-hijau-3.jpg: Green Peafowl 0A2A0093.jpg, oleh JJ Harrison, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AGreen_Peafowl_0A2A0093.jpg
+- merak-hijau-4.jpg: Javan Green Peafowl in Baluran National Park.jpg, oleh Panji Gusti Akbar, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AJavan_Green_Peafowl_in_Baluran_National_Park.jpg
+- burung-enggang-1.jpg: Buceros_rhinoceros_-Singapore_Zoo_-pair-8a.jpg, oleh JP Bennett from Yamato, Japan, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3ABuceros_rhinoceros_-Singapore_Zoo_-pair-8a.jpg
+- burung-enggang-2.jpg: Buceros rhinoceros silvestris (Rhinoceros Hornbill - Rhinozeros-Hornvogel) - Weltvogelpark Walsrode 2012-01.jpg, oleh Olaf Oliviero Riemer, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ABuceros_rhinoceros_silvestris_%28Rhinoceros_Hornbill_-_Rhinozeros-Hornvogel%29_-_Weltvogelpark_Walsrode_2012-01.jpg
+- burung-enggang-3.jpg: Rhinoceros Hornbill nipping a peanut (24075109683).jpg, oleh Thomas Quine, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3ARhinoceros_Hornbill_nipping_a_peanut_%2824075109683%29.jpg
+- burung-enggang-4.jpg: Rhinoceros hornbill at Birdworld 01.jpg, oleh domdomegg, lisensi CC BY 4.0. https://commons.wikimedia.org/wiki/File%3ARhinoceros_hornbill_at_Birdworld_01.jpg
+- rangkong-gading-1.jpg: Helmeted_Hornbill.jpg, oleh Doug Janson, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AHelmeted_Hornbill.jpg
+- rangkong-gading-2.jpg: Helmeted Hornbill.jpg, oleh Doug Janson, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AHelmeted_Hornbill.jpg
+- rangkong-gading-3.jpg: Rhinoplax vigil 546751602.jpg, oleh Ian Dugdale, lisensi CC BY 4.0. https://commons.wikimedia.org/wiki/File%3ARhinoplax_vigil_546751602.jpg
+- rangkong-gading-4.jpg: Buceros-vigil-bvk.JPG, oleh Hydrocorax, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ABuceros-vigil-bvk.JPG
+- elang-jawa-1.jpg: Javan_hawk-eagle_(Nisaetus_bartelsi).jpg, oleh Arif Firmansyah, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3AJavan_hawk-eagle_%28Nisaetus_bartelsi%29.jpg
+- elang-jawa-2.jpg: Javan hawk-eagle (Nisaetus bartelsi).jpg, oleh Arif Firmansyah, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3AJavan_hawk-eagle_%28Nisaetus_bartelsi%29.jpg
+- elang-jawa-3.jpg: Anakan Elang jawa dan Induk Betina.jpg, oleh Bobby Muhidin, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AAnakan_Elang_jawa_dan_Induk_Betina.jpg
+- elang-jawa-4.jpg: Elang Jawa.jpg, oleh EKO PRASTYO, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AElang_Jawa.jpg
+- cenderawasih-besar-1.jpg: Paradisaea_apoda_-Bali_Bird_Park-5.jpg, oleh Andrea Lawardi, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3AParadisaea_apoda_-Bali_Bird_Park-5.jpg
+- cenderawasih-besar-2.jpg: Greater Bird of Paradise (Female - Paradisaea apoda).jpg, oleh Mahbob Yusof, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3AGreater_Bird_of_Paradise_%28Female_-_Paradisaea_apoda%29.jpg
+- cenderawasih-besar-3.jpg: 50 Rupiah (Indonesia).jpg, oleh AKS.9955, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3A50_Rupiah_%28Indonesia%29.jpg
+- cenderawasih-besar-4.jpg: Paradisaea apoda -Bali Bird Park-5.jpg, oleh Andrea Lawardi, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3AParadisaea_apoda_-Bali_Bird_Park-5.jpg
+- jalak-bali-1.jpg: Bali_Myna_0A2A9443.jpg, oleh JJ Harrison, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ABali_Myna_0A2A9443.jpg
+- jalak-bali-2.jpg: A Bali Starling or Rothschild Mynah at the Waddesdon Aviary.jpg, oleh National Trust, Waddesdon Manor, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AA_Bali_Starling_or_Rothschild_Mynah_at_the_Waddesdon_Aviary.jpg
+- jalak-bali-3.jpg: Bali Mynah.jpg, oleh en:User:Cburnett, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ABali_Mynah.jpg
+- jalak-bali-4.jpg: Bali Myna 0A2A9443.jpg, oleh JJ Harrison, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ABali_Myna_0A2A9443.jpg
+- kakatua-jambul-kuning-1.jpg: Cacatua_sulphurea_330278728_(centered).jpg, oleh Kalvin Chan, lisensi CC BY 4.0. https://commons.wikimedia.org/wiki/File%3ACacatua_sulphurea_330278728_%28centered%29.jpg
+- kakatua-jambul-kuning-2.jpg: Yellow-crested Cockatoo.jpg, oleh CharlesLam, lisensi CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File%3AYellow-crested_Cockatoo.jpg
+- kakatua-jambul-kuning-3.jpg: Cacatua sulphurea 330278728 (centered).jpg, oleh Kalvin Chan, lisensi CC BY 4.0. https://commons.wikimedia.org/wiki/File%3ACacatua_sulphurea_330278728_%28centered%29.jpg
+- kasuari-gelambir-ganda-1.jpg: Southern_Cassowary_7071.jpg, oleh Summerdrought, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ASouthern_Cassowary_7071.jpg
+- kasuari-gelambir-ganda-2.jpg: Southern Cassowary 7071.jpg, oleh Summerdrought, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ASouthern_Cassowary_7071.jpg
+- kasuari-gelambir-ganda-3.jpg: Southern cassowary at MAV-USP.jpg, oleh Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ASouthern_cassowary_at_MAV-USP.jpg
+- kasuari-gelambir-ganda-4.jpg: Southern cassowary feet.jpg, oleh Dezidor, lisensi CC BY 3.0. https://commons.wikimedia.org/wiki/File%3ASouthern_cassowary_feet.jpg
+- komodo-1.jpg: 202306_Varanus_komodoensis.jpg, oleh James Jolokia (james1203), lisensi CC BY 4.0. https://commons.wikimedia.org/wiki/File%3A202306_Varanus_komodoensis.jpg
+- komodo-2.jpg: At Chester Zoo 2023 019 - Komodo Dragon (cropped).jpg, oleh Photograph by Mike Peel (www.mikepeel.net)., lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AAt_Chester_Zoo_2023_019_-_Komodo_Dragon_%28cropped%29.jpg
+- komodo-3.jpg: Juvenile Komodo Dragon (Varanus komodoensis) 2.jpg, oleh Bloopityboop, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AJuvenile_Komodo_Dragon_%28Varanus_komodoensis%29_2.jpg
+- komodo-4.jpg: KomodoDragon Wrestle2.jpg, oleh Danadi Sutjianto, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AKomodoDragon_Wrestle2.jpg
+- buaya-muara-1.jpg: SaltwaterCrocodile('Maximo').jpg, oleh Obtained from Molly Ebersold of the St. Augustine Alligator Farm, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3ASaltwaterCrocodile%28%27Maximo%27%29.jpg
+- buaya-muara-2.jpg: Captivated Saltwater Crocodiles of Sundarbans 01.jpg, oleh Fabian Roudra Baroi, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ACaptivated_Saltwater_Crocodiles_of_Sundarbans_01.jpg
+- buaya-muara-3.jpg: Hatchling saltwater crocodile.jpg, oleh Richard.Fisher, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3AHatchling_saltwater_crocodile.jpg
+- buaya-muara-4.jpg: Saltwater Crocodile (Crocodylus porosus) (8851846180).jpg, oleh Matt from Melbourne, Australia, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3ASaltwater_Crocodile_%28Crocodylus_porosus%29_%288851846180%29.jpg
+- sanca-kembang-1.jpg: Python_reticulatus_сетчатый_питон-2.jpg, oleh This photography was created by Mariluna. Other photos see here., lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3APython_reticulatus_%D1%81%D0%B5%D1%82%D1%87%D0%B0%D1%82%D1%8B%D0%B9_%D0%BF%D0%B8%D1%82%D0%BE%D0%BD-2.jpg
+- sanca-kembang-2.jpg: Malayopython reticulatus, Reticulated python - Kaeng Krachan District, Phetchaburi Province (47924282891).jpg, oleh Rushenb, lisensi CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File%3AMalayopython_reticulatus%2C_Reticulated_python_-_Kaeng_Krachan_District%2C_Phetchaburi_Province_%2847924282891%29.jpg
+- sanca-kembang-3.jpg: Reticulated-python.jpg, oleh Kailash kumbhkar, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AReticulated-python.jpg
+- sanca-kembang-4.jpg: Reticulated Python at Little Rays Reptile Zoo.jpg, oleh Keith Pomakis, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AReticulated_Python_at_Little_Rays_Reptile_Zoo.jpg
+- kobra-raja-1.jpg: 12_-_The_Mystical_King_Cobra_and_Coffee_Forests.jpg, oleh Michael Allen Smith from Seattle, USA, lisensi CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File%3A12_-_The_Mystical_King_Cobra_and_Coffee_Forests.jpg
+- kobra-raja-2.jpg: 12 - The Mystical King Cobra and Coffee Forests.jpg, oleh Michael Allen Smith from Seattle, USA, lisensi CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File%3A12_-_The_Mystical_King_Cobra_and_Coffee_Forests.jpg
+- kobra-raja-3.jpg: Baby king cobra front view.JPG, oleh Biomedicinal, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ABaby_king_cobra_front_view.JPG
+- kobra-raja-4.jpg: Baby king cobra neck pattern.JPG, oleh Biomedicinal, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ABaby_king_cobra_neck_pattern.JPG
+- penyu-hijau-1.jpg: Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg, oleh Charles J. Sharp, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AGreen_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg
+- penyu-hijau-2.jpg: Chelonia mydas Green Turtle Hatchling (113841713).jpg, oleh Stefan Hunt, lisensi CC BY 3.0. https://commons.wikimedia.org/wiki/File%3AChelonia_mydas_Green_Turtle_Hatchling_%28113841713%29.jpg
+- penyu-hijau-3.jpg: Confiscated musical instrument made from green turtle.jpg, oleh Grendelkhan, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AConfiscated_musical_instrument_made_from_green_turtle.jpg
+- penyu-hijau-4.jpg: Female Green Sea Turtle.jpg, oleh Pelf (talk) (Uploads), lisensi Public domain. https://commons.wikimedia.org/wiki/File%3AFemale_Green_Sea_Turtle.jpg
+- katak-merah-1.jpg: Flickr - Sasoriza - Toad's Oil Q^A.jpg, oleh Bryan Chan from Toronto, Canada, lisensi CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File%3AFlickr_-_Sasoriza_-_Toad%27s_Oil_Q%5EA.jpg
+- katak-pohon-terbang-1.png: Rhacophorus_reinwardtii.png, oleh Jean Gabriel Prêtre (1769–~1845), lisensi Public domain. https://commons.wikimedia.org/wiki/File%3ARhacophorus_reinwardtii.png
+- katak-pohon-terbang-2.png: Rhacophorus reinwardtii.png, oleh Jean Gabriel Prêtre (1769–~1845), lisensi Public domain. https://commons.wikimedia.org/wiki/File%3ARhacophorus_reinwardtii.png
+- katak-pohon-terbang-3.jpg: Zhangixalus thaoae Holotype.jpg, oleh Nguyen TT, Nguyen HH, Ninh HT, Le LTH, Bui HT, Orlov N, Hoang CV, Ziegler T, lisensi CC BY 4.0. https://commons.wikimedia.org/wiki/File%3AZhangixalus_thaoae_Holotype.jpg
+- katak-tanduk-malaya-1.jpg: 20230520_Pelobatrachus_nasutus.jpg, oleh James Hunt (james1203), lisensi CC BY 4.0. https://commons.wikimedia.org/wiki/File%3A20230520_Pelobatrachus_nasutus.jpg
+- katak-tanduk-malaya-2.jpg: Long-nosed Horned Frog tadpoles CAS 2.JPG, oleh BrokenSphere, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ALong-nosed_Horned_Frog_tadpoles_CAS_2.JPG
+- katak-tanduk-malaya-3.jpg: 20230520 Pelobatrachus nasutus.jpg, oleh James Hunt (james1203), lisensi CC BY 4.0. https://commons.wikimedia.org/wiki/File%3A20230520_Pelobatrachus_nasutus.jpg
+- katak-pohon-raksasa-1.jpg: Litoria_infrafrenata_-_Julatten.jpg, oleh JJ Harrison (https://www.jjharrison.com.au/), lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ALitoria_infrafrenata_-_Julatten.jpg
+- katak-pohon-raksasa-2.jpg: Green Tree Snake eating White-lipped Tree Frog.JPG, oleh John Hill, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AGreen_Tree_Snake_eating_White-lipped_Tree_Frog.JPG
+- katak-pohon-raksasa-3.jpg: White-lipped tree frog (Nyctimystes infrafrenatus) Daintree.jpg, oleh Charles J. Sharp, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AWhite-lipped_tree_frog_%28Nyctimystes_infrafrenatus%29_Daintree.jpg
+- katak-pohon-raksasa-4.jpg: Litoria infrafrenata.jpg, oleh tidak diketahui, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ALitoria_infrafrenata.jpg
+- arwana-asia-1.jpg: Arowana.jpg, oleh Marcel Burkhard, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AArowana.jpg
+- arwana-asia-2.jpg: Asian arowana scales.JPG, oleh Ginkgo100, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AAsian_arowana_scales.JPG
+- arwana-asia-3.jpg: Scleropages formosus Prague 2012 1.jpg, oleh Karelj, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AScleropages_formosus_Prague_2012_1.jpg
+- arwana-asia-4.jpg: Scleropages formosus Prague 2012 2.jpg, oleh Karelj, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AScleropages_formosus_Prague_2012_2.jpg
+- raja-laut-1.jpg: Indonesian_coelacanth,_Expo_2015.jpg, oleh Claudio Martino, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AIndonesian_coelacanth%2C_Expo_2015.jpg
+- raja-laut-2.jpg: Indonesian coelacanth, Expo 2015.jpg, oleh Claudio Martino, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AIndonesian_coelacanth%2C_Expo_2015.jpg
+- raja-laut-3.jpg: Latimeria menadoensis.jpg, oleh tidak diketahui, lisensi CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File%3ALatimeria_menadoensis.jpg
+- hiu-paus-1.jpg: Similan_Dive_Center_-_great_whale_shark.jpg, oleh Abe Khao Lak, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ASimilan_Dive_Center_-_great_whale_shark.jpg
+- hiu-paus-2.jpg: Male whale shark at Georgia Aquarium.jpg, oleh Zac Wolf, lisensi CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File%3AMale_whale_shark_at_Georgia_Aquarium.jpg
+- hiu-paus-3.jpg: Similan Dive Center - great whale shark.jpg, oleh Abe Khao Lak, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ASimilan_Dive_Center_-_great_whale_shark.jpg
+- hiu-paus-4.jpg: Whale Shark (Rhincodon typus) with open mouth in La Paz, Mexico.jpg, oleh Matthew T Rader, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AWhale_Shark_%28Rhincodon_typus%29_with_open_mouth_in_La_Paz%2C_Mexico.jpg
+- kupu-sayap-burung-1.jpg: Troides_helena_-_upperside.JPG, oleh A.S.Kono, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ATroides_helena_-_upperside.JPG
+- kupu-sayap-burung-2.jpg: Common Birdwing ( সোনাল)01.JPG, oleh Atudu, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ACommon_Birdwing_%28_%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B2%2901.JPG
+- kupu-sayap-burung-3.jpg: Common Birdwing ( সোনাল)03.JPG, oleh Atudu, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ACommon_Birdwing_%28_%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B2%2903.JPG
+- kupu-sayap-burung-4.jpg: Troides helena - upperside.JPG, oleh A.S.Kono, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ATroides_helena_-_upperside.JPG
+- kupu-raja-brooke-1.jpg: Trogonoptera_brookiana_albescens_197993570.jpg, oleh CheongWeei Gan, lisensi CC BY 4.0. https://commons.wikimedia.org/wiki/File%3ATrogonoptera_brookiana_albescens_197993570.jpg
+- kupu-raja-brooke-2.jpg: Trogonoptera-brookiana--2-male--Malaysia-2008.jpg, oleh DirkHeumannK1966, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ATrogonoptera-brookiana--2-male--Malaysia-2008.jpg
+- kupu-raja-brooke-3.jpg: TrogonopteraBrookeanaRippon.jpg, oleh Robert Henry Fernando Rippon (d 1917), lisensi Public domain. https://commons.wikimedia.org/wiki/File%3ATrogonopteraBrookeanaRippon.jpg
+- kupu-raja-brooke-4.jpg: Trogonoptera brookiana 0588.JPG, oleh Anaxibia, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ATrogonoptera_brookiana_0588.JPG
+- ngengat-atlas-1.jpg: Attacus_atlas_qtl3.jpg, oleh Quartl, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AAttacus_atlas_qtl3.jpg
+- ngengat-atlas-2.jpg: Atlas Moth Caterpillar.jpg, oleh Kramthenik27, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AAtlas_Moth_Caterpillar.jpg
+- ngengat-atlas-3.jpg: Atlas Moth EGGS.jpg, oleh Sachin Palkar, lisensi CC BY 3.0. https://commons.wikimedia.org/wiki/File%3AAtlas_Moth_EGGS.jpg
+- ngengat-atlas-4.jpg: Attacus-atlas-caterpillar.jpg, oleh Steven G. Johnson, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AAttacus-atlas-caterpillar.jpg
+- kepiting-kenari-1.jpg: Coconut_Crab_Birgus_latro.jpg, oleh Drew Avery, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3ACoconut_Crab_Birgus_latro.jpg
+- kepiting-kenari-2.jpg: CoconutCrabDictionnaireDHistoireNaturelle1849.jpg, oleh Unknown (prints by Travies, Blanchard, Oudart, Pretre and Maubert), lisensi Public domain. https://commons.wikimedia.org/wiki/File%3ACoconutCrabDictionnaireDHistoireNaturelle1849.jpg
+- kepiting-kenari-3.jpg: Coconut Crab Birgus latro.jpg, oleh Drew Avery, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3ACoconut_Crab_Birgus_latro.jpg
+- kepiting-kenari-4.jpg: Juvenile coconut crab (uga) in shell (Niue).jpg, oleh Pseudopanax at English Wikipedia, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3AJuvenile_coconut_crab_%28uga%29_in_shell_%28Niue%29.jpg
+- bunga-bangkai-1.jpg: Amorphophallus_titanum_(corpse_flower)_-_2.jpg, oleh Sailing moose, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AAmorphophallus_titanum_%28corpse_flower%29_-_2.jpg
+- bunga-bangkai-2.jpg: Amorphophallus titanum (2943617645).jpg, oleh Alex Lomas, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3AAmorphophallus_titanum_%282943617645%29.jpg
+- bunga-bangkai-3.jpg: Amorphophallus titanum (Araceae) Titan Arum Foto © W. Barthlott, Bot.Gard. Bonn.jpg, oleh Foto © W. Barthlott, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AAmorphophallus_titanum_%28Araceae%29_Titan_Arum_Foto_%C2%A9_W._Barthlott%2C_Bot.Gard._Bonn.jpg
+- bunga-bangkai-4.jpg: Amorphophallus titanum (Aracerae) Titan Arum, tuber 117 kg, May 2006, Foto © W. Barthlott, Bot.Gard. Bonn.jpg, oleh Foto © W. Barthlott, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AAmorphophallus_titanum_%28Aracerae%29_Titan_Arum%2C_tuber_117_kg%2C_May_2006%2C_Foto_%C2%A9_W._Barthlott%2C_Bot.Gard._Bonn.jpg
+- rafflesia-arnoldii-1.jpg: Rafflesia_arnoldii,_Sumatra.jpg, oleh LukeTriton, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ARafflesia_arnoldii%2C_Sumatra.jpg
+- rafflesia-arnoldii-2.jpg: Rafflesia arnoldii, Sumatra.jpg, oleh LukeTriton, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ARafflesia_arnoldii%2C_Sumatra.jpg
+- rafflesia-arnoldii-3.jpg: Rafflesia arnoldii and buds.JPG, oleh Raphaelhui (talk), lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ARafflesia_arnoldii_and_buds.JPG
+- rafflesia-arnoldii-4.jpg: Rafflesia.jpg, oleh PlusMinus, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ARafflesia.jpg
+- rafflesia-patma-1.png: Rafflesia_patma_Blume_in_Bogor_Botanical_Gardens.png, oleh Mursidawati S., lisensi CC BY 4.0. https://commons.wikimedia.org/wiki/File%3ARafflesia_patma_Blume_in_Bogor_Botanical_Gardens.png
+- rafflesia-patma-2.png: Rafflesia patma Blume in Bogor Botanical Gardens.png, oleh Mursidawati S., lisensi CC BY 4.0. https://commons.wikimedia.org/wiki/File%3ARafflesia_patma_Blume_in_Bogor_Botanical_Gardens.png
+- anggrek-bulan-1.jpg: Phalaenopsis_amabilis_Orchi_198.jpg, oleh Orchi, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3APhalaenopsis_amabilis_Orchi_198.jpg
+- anggrek-bulan-2.jpg: Phalaenopsis amabilis Orchi 198.jpg, oleh Orchi, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3APhalaenopsis_amabilis_Orchi_198.jpg
+- anggrek-hitam-1.jpg: Coelogyne_pandurata.jpg, oleh Si Gam, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ACoelogyne_pandurata.jpg
+- anggrek-hitam-2.jpg: Coelogyne pandurata.jpg, oleh Si Gam, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ACoelogyne_pandurata.jpg
+- anggrek-macan-1.jpg: Grammatophyllum_speciosum_-_Lucas_Christofides_-_397002041.jpeg, oleh Lucas Christofides, lisensi CC BY 4.0. https://commons.wikimedia.org/wiki/File%3AGrammatophyllum_speciosum_-_Lucas_Christofides_-_397002041.jpeg
+- anggrek-macan-2.jpg: Grammatophyllum speciosum - Lucas Christofides - 397002041.jpeg, oleh Lucas Christofides, lisensi CC BY 4.0. https://commons.wikimedia.org/wiki/File%3AGrammatophyllum_speciosum_-_Lucas_Christofides_-_397002041.jpeg
+- anggrek-macan-3.jpg: Grammatophyllum speciosum - Paxton.jpg, oleh tidak diketahui, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3AGrammatophyllum_speciosum_-_Paxton.jpg
+- anggrek-macan-4.jpg: Grammatophyllum speciosum kz07.jpg, oleh Krzysztof Ziarnek, Kenraiz, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AGrammatophyllum_speciosum_kz07.jpg
+- kantong-semar-1.jpg: N.macrophylla_x_lowii.jpg, oleh hirosi SBM, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3AN.macrophylla_x_lowii.jpg
+- kantong-semar-2.jpg: Nepenthes Flower (15163749085).jpg, oleh incidencematrix, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3ANepenthes_Flower_%2815163749085%29.jpg
+- kantong-semar-3.jpg: Nepenthes Species Plantarum.jpg, oleh tidak diketahui, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3ANepenthes_Species_Plantarum.jpg
+- kantong-semar-4.jpg: Nepenthes distillatoria - Thesaurus zeylanicus (1737).jpg, oleh Johannes Burman, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3ANepenthes_distillatoria_-_Thesaurus_zeylanicus_%281737%29.jpg
+- edelweis-jawa-1.jpg: Javanese_Edelwiss_at_Mount_Bromo.jpg, oleh Alex Lapuerta, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3AJavanese_Edelwiss_at_Mount_Bromo.jpg
+- edelweis-jawa-2.jpg: Javanese Edelweiss.JPG, oleh Sulingbambu, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AJavanese_Edelweiss.JPG
+- edelweis-jawa-3.jpg: Javanese Edelweiss Close Up.JPG, oleh Sulingbambu, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AJavanese_Edelweiss_Close_Up.JPG
+- edelweis-jawa-4.jpg: Javanese Edelweiss Field.JPG, oleh Sulingbambu, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AJavanese_Edelweiss_Field.JPG
+- jati-1.jpg: Starr_010304-0485_Tectona_grandis.jpg, oleh Forest & Kim Starr, lisensi CC BY 3.0. https://commons.wikimedia.org/wiki/File%3AStarr_010304-0485_Tectona_grandis.jpg
+- jati-2.jpg: LNER teak coaches.jpg, oleh Black Kite at English Wikipedia
+- jati-3.jpg: Leaves of Tectona grandis (Teak).jpg, oleh Amrith Raj, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ALeaves_of_Tectona_grandis_%28Teak%29.jpg
+- jati-4.jpg: McIntosh Teak Fold-Over Top with Nest of Tables.jpg, oleh Tangerineduel, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AMcIntosh_Teak_Fold-Over_Top_with_Nest_of_Tables.jpg
+- ulin-1.jpg: Eusideroxylon_zwageri.JPG, oleh Patrice78500, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3AEusideroxylon_zwageri.JPG
+- ulin-2.jpg: Dead Belian or Bornean Ironwood (Eusideroxylon zwageri) covered with epiphytes ... (23652830926).jpg, oleh Bernard DUPONT from FRANCE, lisensi CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File%3ADead_Belian_or_Bornean_Ironwood_%28Eusideroxylon_zwageri%29_covered_with_epiphytes_..._%2823652830926%29.jpg
+- ulin-3.jpg: Eusideroxylon zwageri.JPG, oleh Patrice78500, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3AEusideroxylon_zwageri.JPG
+- ulin-4.jpg: Pohon Ulin.jpg, oleh Hertafuimycena, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3APohon_Ulin.jpg
+- bakau-1.jpg: Rhizophora_mucronata_Propagules.jpg, oleh self, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ARhizophora_mucronata_Propagules.jpg
+- bakau-2.jpg: Rhizophora mucronata2.jpg, oleh self, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ARhizophora_mucronata2.jpg
+- bakau-3.jpg: Rhizophora mucronata MHNT.BOT.2025.31.17.jpg, oleh Roger Culos, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ARhizophora_mucronata_MHNT.BOT.2025.31.17.jpg
+- bakau-4.jpg: Rhizophora mucronata with propagule at Muzhappilangad.jpg, oleh Shagil Kannur, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ARhizophora_mucronata_with_propagule_at_Muzhappilangad.jpg
+- cendana-1.jpg: Santalum_album_-_Köhler–s_Medizinal-Pflanzen-128.jpg, oleh Franz Eugen Köhler, Köhler's Medizinal-Pflanzen, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3ASantalum_album_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-128.jpg
+- cendana-2.jpg: SantalumAlbumLeaf.jpg, oleh L. Shyamal, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ASantalumAlbumLeaf.jpg
+- cendana-3.jpg: SantalumAlbumSapling.jpg, oleh L. Shyamal, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3ASantalumAlbumSapling.jpg
+- cendana-4.jpg: Santalum album (Chandan) in Hyderabad, AP W2 IMG 0023.jpg, oleh J.M.Garg, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ASantalum_album_%28Chandan%29_in_Hyderabad%2C_AP_W2_IMG_0023.jpg
+- pala-1.jpg: Myristica_fragrans_-_Köhler–s_Medizinal-Pflanzen-097.jpg, oleh Franz Eugen Köhler, Köhler's Medizinal-Pflanzen, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3AMyristica_fragrans_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-097.jpg
+- pala-2.jpg: Myristica Fragrans - ജാതിമരം.JPG, oleh കാക്കര, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AMyristica_Fragrans_-_%E0%B4%9C%E0%B4%BE%E0%B4%A4%E0%B4%BF%E0%B4%AE%E0%B4%B0%E0%B4%82.JPG
+- pala-3.jpg: Myristica fragrans - Köhler–s Medizinal-Pflanzen-097.jpg, oleh Franz Eugen Köhler, Köhler's Medizinal-Pflanzen, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3AMyristica_fragrans_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-097.jpg
+- pala-4.jpg: Jayaphal (Konkani- जायफळ) (6935056401).jpg, oleh Dinesh Valke from Thane, India, lisensi CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File%3AJayaphal_%28Konkani-_%E0%A4%9C%E0%A4%BE%E0%A4%AF%E0%A4%AB%E0%A4%B3%29_%286935056401%29.jpg
+- cengkeh-1.jpg: Syzygium_aromaticum_-_Köhler–s_Medizinal-Pflanzen-030.jpg, oleh Franz Eugen Köhler, Köhler's Medizinal-Pflanzen, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3ASyzygium_aromaticum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-030.jpg
+- cengkeh-2.jpg: Syzygium aromaticum - Köhler–s Medizinal-Pflanzen-030.jpg, oleh Franz Eugen Köhler, Köhler's Medizinal-Pflanzen, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3ASyzygium_aromaticum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-030.jpg
+- cengkeh-3.jpg: Clove close up.jpg, oleh Sanjay Acharya, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AClove_close_up.jpg
+- cengkeh-4.jpg: ClovesDried.jpg, oleh Brian Arthur, lisensi CC BY 2.5. https://commons.wikimedia.org/wiki/File%3AClovesDried.jpg
+- melati-1.jpg: Arabian_jasmin,_Tunisia_2010.jpg, oleh Habib M'henni, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AArabian_jasmin%2C_Tunisia_2010.jpg
+- melati-2.jpg: Jasminum sambac.jpg, oleh Jun's World, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3AJasminum_sambac.jpg
+- melati-3.jpg: Jasminum sambac1SHSU.jpg, oleh Shu Suehiro, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AJasminum_sambac1SHSU.jpg
+- melati-4.jpg: Jasminum sambac 'Grand Duke of Tuscany'.jpg, oleh Scott Zona, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3AJasminum_sambac_%27Grand_Duke_of_Tuscany%27.jpg
+- pinus-sumatera-1.jpg: Pohon_Pinus_(P._merkusii).jpg, oleh Sadarachmat, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3APohon_Pinus_%28P._merkusii%29.jpg
+- pinus-sumatera-2.jpg: Pinus merkusii Toba1.jpg, oleh mohd fahmi on Flickr, lisensi CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File%3APinus_merkusii_Toba1.jpg
+- pinus-sumatera-3.jpg: Pohon Pinus (P. merkusii).jpg, oleh Sadarachmat, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3APohon_Pinus_%28P._merkusii%29.jpg
+- hutan-1.jpg: Aerial_view_of_the_Amazon_Rainforest.jpg, oleh lubasi, lisensi CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File%3AAerial_view_of_the_Amazon_Rainforest.jpg
+- hutan-2.jpg: Aerial view of the Amazon Rainforest.jpg, oleh lubasi, lisensi CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File%3AAerial_view_of_the_Amazon_Rainforest.jpg
+- hutan-3.jpg: Chiapas Rainforest.jpg, oleh Bild von bere von awstburg auf Pixabay, lisensi CC0. https://commons.wikimedia.org/wiki/File%3AChiapas_Rainforest.jpg
+- hutan-4.jpg: Living on the rainforest.jpg, oleh JMGRACIA100, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ALiving_on_the_rainforest.jpg
+- plastik-1.jpg: Lepidochelys_olivacea_Landaa.JPG, oleh Sébastien Stradal for MDC Seamarc Maldives, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ALepidochelys_olivacea_Landaa.JPG
+- plastik-2.jpg: 004 Beach pollution in Tenerife - Atlantic Ocean beach plastic garbage debris.jpg, oleh Marek Ślusarczyk (Tupungato) Photo portfolio, lisensi CC BY 3.0. https://commons.wikimedia.org/wiki/File%3A004_Beach_pollution_in_Tenerife_-_Atlantic_Ocean_beach_plastic_garbage_debris.jpg
+- plastik-3.jpg: Beach plastic waste 3.jpg, oleh Fquasie, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ABeach_plastic_waste_3.jpg
+- plastik-4.jpg: Beach plastic waste 7.jpg, oleh Fquasie, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3ABeach_plastic_waste_7.jpg
+- kayu-1.jpg: Great_outdoors_06.jpg, oleh Randula Alahakoon, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AGreat_outdoors_06.jpg
+- kayu-2.jpg: A deciduous beech forest in Slovenia.jpg, oleh tidak diketahui, lisensi CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File%3AA_deciduous_beech_forest_in_Slovenia.jpg
+- kayu-3.jpg: Amazonie deforestation.jpg, oleh tidak diketahui, lisensi Public domain. https://commons.wikimedia.org/wiki/File%3AAmazonie_deforestation.jpg
+- kayu-4.jpg: Checkerboard forest in Idaho.jpg, oleh "An astronaut aboard the International Space Station"—"a member of the Expedition 50 crew", lisensi Public domain. https://commons.wikimedia.org/wiki/File%3ACheckerboard_forest_in_Idaho.jpg
+- keluarga-1.jpg: Columbus_Zoo_-_51284624854.jpg, oleh loganrickert, lisensi CC BY 2.0. https://commons.wikimedia.org/wiki/File%3AColumbus_Zoo_-_51284624854.jpg
+- keluarga-2.jpg: A Guayaquil squirrel feeding on birdseed.jpg, oleh Manuelito2021consupadre, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AA_Guayaquil_squirrel_feeding_on_birdseed.jpg
+- keluarga-3.jpg: African Elephant at the North Carolina Zoo 6.jpg, oleh DiscoA340, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AAfrican_Elephant_at_the_North_Carolina_Zoo_6.jpg
+- keluarga-4.jpg: Afrykarium tunel.jpg, oleh Lower Silesia, lisensi CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AAfrykarium_tunel.jpg
