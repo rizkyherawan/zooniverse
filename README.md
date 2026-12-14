@@ -17,6 +17,7 @@ js/pages.js           semua halaman dan kuis
 js/app.js             tombol, event, router, inisialisasi
 assets/fonts/         Inter dan Poppins
 assets/img/           tempat foto spesies
+assets/sound/         berkas suara satwa (mis. harimau_sumatera.mp3)
 tools/                skrip pengunduh foto
 tailwind.config.js    warna dan pengaturan Tailwind
 ```
@@ -113,6 +114,6 @@ Alamat yang tidak dikenal menampilkan halaman 404, dan kegagalan render menampil
 ## Catatan
 
 - Data spesies, zona, jadwal, dan artikel adalah data contoh.
-- Pemutar suara di halaman detail fauna masih contoh, belum ada berkas audio.
+- Pemutar suara di halaman detail fauna mendukung berkas audio lokal melalui properti `a` di `js/spesies.js` (sudah terpasang untuk Harimau Sumatera di `assets/sound/harimau_sumatera.mp3`); spesies lain dengan `a:1` masih memakai pemutar contoh.
 - Peta zona berupa ilustrasi SVG. Tombol unduh menyimpan petanya sebagai berkas SVG.
 - Foto dari Wikipedia dan Wikimedia Commons memakai lisensi masing-masing, lihat `assets/img/CREDITS.md` setelah foto diunduh.

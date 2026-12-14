@@ -1,11 +1,11 @@
 /* Data spesies Zooniverse (data contoh untuk tugas, disusun dari sumber umum).
    Kolom:  id, w (judul artikel Wikipedia untuk foto), t (fauna/flora), n (nama), l (nama latin), k (kelas),
-           s (status IUCN), z (id zona), h (habitat utama), a (1 = ada suara), c (warna cadangan foto),
+           s (status IUCN), z (id zona), h (habitat utama), a (path berkas suara, atau 1 = pemutar contoh), c (warna cadangan foto),
            tx ('Ordo|Famili|Genus'; kerajaan, filum, kelas diambil dari CL di components.js, atau dari o),
            d (ringkas), ds (deskripsi lengkap), fa (5 fakta), f (fakta unik), tb (5 tab), ek (peran dalam ekosistem). */
 const S=[
 /* ---------- MAMALIA ---------- */
-{id:'harimau-sumatera',w:['Sumatran tiger'],t:'fauna',n:'Harimau Sumatera',l:'Panthera tigris sumatrae',k:'Mamalia',s:'CR',z:'cakar',h:'Hutan Hujan Tropis',a:1,c:'#B45309',tx:'Carnivora|Felidae|Panthera',
+{id:'harimau-sumatera',w:['Sumatran tiger'],t:'fauna',n:'Harimau Sumatera',l:'Panthera tigris sumatrae',k:'Mamalia',s:'CR',z:'cakar',h:'Hutan Hujan Tropis',a:'assets/sound/harimau_sumatera.mp3',c:'#B45309',tx:'Carnivora|Felidae|Panthera',
  d:'Kucing besar endemik Pulau Sumatera yang menjaga keseimbangan hutan.',
  ds:'Harimau Sumatera hanya hidup di Pulau Sumatera dan menjadi satu-satunya harimau yang masih tersisa di Indonesia. Ukurannya paling kecil di antara subspesies harimau, dengan belang yang lebih rapat dan gelap.',
  fa:['2–2,5 m','75–140 kg','15–20 tahun','Karnivora','Sumatera'],f:'Corak belang setiap harimau berbeda, seperti sidik jari manusia.',
