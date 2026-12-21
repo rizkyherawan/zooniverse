@@ -14,8 +14,15 @@ test('audio manifest, real MP3 assets, source/credits and frontend data',()=>{
  for(const [id,a] of Object.entries(manifest)){
   assert.equal(catalog.find(s=>s.id===id)?.l,a.catalogTaxon);
   assert.equal(a.file,'/assets/audio/'+id+'.mp3');
-  assert.ok(/^https:\/\//.test(a.source));assert.match(a.license,/^CC( BY|0)/);
-  assert.ok(a.author&&a.licenseUrl&&a.duration>0&&credits.includes(a.file.split('/').pop()));
+  if(a.localAsset){
+   assert.equal(a.educationOnly,true);
+   assert.ok(a.license);
+  }else{
+   assert.ok(/^https:\/\//.test(a.source));
+   assert.match(a.license,/^CC( BY|0)/);
+   assert.ok(a.licenseUrl);
+  }
+  assert.ok(a.author&&a.duration>0&&credits.includes(a.file.split('/').pop()));
   const b=fs.readFileSync(path.join(root,a.file.slice(1)));
   assert.ok(b.length>4096&&((b[0]===0xff&&(b[1]&0xe0)===0xe0)||b.subarray(0,3).toString()==='ID3'));
  }

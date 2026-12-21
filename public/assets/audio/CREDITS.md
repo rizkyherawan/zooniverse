@@ -4,6 +4,42 @@ Rekaman MP3 lokal; bukan audio sintetis. Identifikasi mengikuti sumber dan nama 
 
 Hak dan atribusi mengikuti lisensi masing-masing. Tidak ada pengesahan dari perekam.
 
+## Babirusa — `babirusa.mp3`
+
+- Takson: *Babyrousa babyrussa*. Rekaman lokal dari aset proyek (`assets/sound`).
+- Jenis suara: Suara babirusa dari koleksi audio lokal proyek.
+- Kredit: Aset lokal proyek (assets/sound)
+- Sumber: Berkas lokal `assets/sound/babirusa.mp3`
+- Lisensi: Khusus demo akademik (lisensi sumber belum diaudit) — **khusus nonkomersial**
+- Durasi MP3: 70.1 detik. Perubahan: Disalin dari `assets/sound/babirusa.mp3` tanpa pengubahan audio.
+
+## Badak Sumatera — `badak-sumatera.mp3`
+
+- Takson: *Dicerorhinus sumatrensis*. Rekaman suara badak dari aset lokal proyek (referensi umum badak; subspesies belum terverifikasi).
+- Jenis suara: Suara badak (referensi lokal proyek).
+- Kredit: Aset lokal proyek (assets/sound)
+- Sumber: Berkas lokal `assets/sound/badak.mp3`
+- Lisensi: Khusus demo akademik (lisensi sumber belum diaudit) — **khusus nonkomersial**
+- Durasi MP3: 2.1 detik. Perubahan: Disalin dari `assets/sound/badak.mp3` tanpa pengubahan audio.
+
+## Bekantan — `bekantan.mp3`
+
+- Takson: *Nasalis larvatus*. Rekaman lokal dari aset proyek (`assets/sound`).
+- Jenis suara: Vokalisasi bekantan dari koleksi audio lokal proyek.
+- Kredit: Aset lokal proyek (assets/sound)
+- Sumber: Berkas lokal `assets/sound/bekantan.mp3`
+- Lisensi: Khusus demo akademik (lisensi sumber belum diaudit) — **khusus nonkomersial**
+- Durasi MP3: 70.1 detik. Perubahan: Disalin dari `assets/sound/bekantan.mp3` tanpa pengubahan audio.
+
+## Beruang Madu — `beruang-madu.mp3`
+
+- Takson: *Helarctos malayanus*. Rekaman lokal dari aset proyek (`assets/sound`).
+- Jenis suara: Suara beruang madu dari koleksi audio lokal proyek.
+- Kredit: Aset lokal proyek (assets/sound)
+- Sumber: Berkas lokal `assets/sound/beruang.mp3`
+- Lisensi: Khusus demo akademik (lisensi sumber belum diaudit) — **khusus nonkomersial**
+- Durasi MP3: 1.3 detik. Perubahan: Disalin dari `assets/sound/beruang.mp3` tanpa pengubahan audio.
+
 ## Buaya Muara — `buaya-muara.mp3`
 
 - Takson: *Crocodylus porosus*. Identifikasi Research Grade, sesuai spesies katalog.
@@ -23,6 +59,15 @@ Hak dan atribusi mengikuti lisensi masing-masing. Tidak ada pengesahan dari pere
 - File asli: [https://upload.wikimedia.org/wikipedia/commons/a/aa/Rhinoceros_hornbill_call.ogg](https://upload.wikimedia.org/wikipedia/commons/a/aa/Rhinoceros_hornbill_call.ogg)
 - Lisensi: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 - Durasi MP3: 14.0 detik. Perubahan: MP3 mono; normalisasi volume.
+
+## Cenderawasih Besar — `cenderawasih-besar.mp3`
+
+- Takson: *Paradisaea apoda*. Rekaman lokal dari aset proyek (`assets/sound`).
+- Jenis suara: Kicauan cenderawasih besar dari koleksi audio lokal proyek.
+- Kredit: Aset lokal proyek (assets/sound)
+- Sumber: Berkas lokal `assets/sound/burung_cendrawasih.mp3`
+- Lisensi: Khusus demo akademik (lisensi sumber belum diaudit) — **khusus nonkomersial**
+- Durasi MP3: 23.7 detik. Perubahan: Disalin dari `assets/sound/burung_cendrawasih.mp3` tanpa pengubahan audio.
 
 ## Elang Jawa — `elang-jawa.mp3`
 
@@ -53,6 +98,15 @@ Hak dan atribusi mengikuti lisensi masing-masing. Tidak ada pengesahan dari pere
 - File asli: [https://upload.wikimedia.org/wikipedia/commons/4/42/Sumatran_tiger_(Panthera_tigris_sumatrae)_vocalising.webm](https://upload.wikimedia.org/wikipedia/commons/4/42/Sumatran_tiger_(Panthera_tigris_sumatrae)_vocalising.webm)
 - Lisensi: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
 - Durasi MP3: 18.1 detik. Perubahan: Ekstraksi audio dari video; MP3 mono; normalisasi volume.
+
+## Hiu Paus — `hiu-paus.mp3`
+
+- Takson: *Rhincodon typus*. Rekaman lokal dari aset proyek (`assets/sound`).
+- Jenis suara: Rekaman suara bawah air hiu paus dari koleksi audio lokal proyek.
+- Kredit: Aset lokal proyek (assets/sound)
+- Sumber: Berkas lokal `assets/sound/hiu_paus.mp3`
+- Lisensi: Khusus demo akademik (lisensi sumber belum diaudit) — **khusus nonkomersial**
+- Durasi MP3: 64.9 detik. Perubahan: Disalin dari `assets/sound/hiu_paus.mp3` tanpa pengubahan audio.
 
 ## Jalak Bali — `jalak-bali.mp3`
 
@@ -113,6 +167,33 @@ Hak dan atribusi mengikuti lisensi masing-masing. Tidak ada pengesahan dari pere
 - File asli: [https://static.inaturalist.org/sounds/855292.wav?1701611448](https://static.inaturalist.org/sounds/855292.wav?1701611448)
 - Lisensi: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) — **khusus nonkomersial**
 - Durasi MP3: 16.0 detik. Perubahan: MP3 mono; normalisasi volume.
+
+## Kobra Raja — `kobra-raja.mp3`
+
+- Takson: *Ophiophagus hannah*. Rekaman lokal dari aset proyek (`assets/sound`).
+- Jenis suara: Desisan kobra raja dari koleksi audio lokal proyek.
+- Kredit: Aset lokal proyek (assets/sound)
+- Sumber: Berkas lokal `assets/sound/ular_kobra.mp3`
+- Lisensi: Khusus demo akademik (lisensi sumber belum diaudit) — **khusus nonkomersial**
+- Durasi MP3: 21.8 detik. Perubahan: Disalin dari `assets/sound/ular_kobra.mp3` tanpa pengubahan audio.
+
+## Komodo — `komodo.mp3`
+
+- Takson: *Varanus komodoensis*. Rekaman lokal dari aset proyek (`assets/sound`).
+- Jenis suara: Suara komodo dari koleksi audio lokal proyek.
+- Kredit: Aset lokal proyek (assets/sound)
+- Sumber: Berkas lokal `assets/sound/komodo.mp3`
+- Lisensi: Khusus demo akademik (lisensi sumber belum diaudit) — **khusus nonkomersial**
+- Durasi MP3: 17.4 detik. Perubahan: Disalin dari `assets/sound/komodo.mp3` tanpa pengubahan audio.
+
+## Macan Tutul Jawa — `macan-tutul-jawa.mp3`
+
+- Takson: *Panthera pardus melas*. Rekaman lokal dari aset proyek (`assets/sound`).
+- Jenis suara: Suara macan tutul dari koleksi audio lokal proyek.
+- Kredit: Aset lokal proyek (assets/sound)
+- Sumber: Berkas lokal `assets/sound/macan_tutul.mp3`
+- Lisensi: Khusus demo akademik (lisensi sumber belum diaudit) — **khusus nonkomersial**
+- Durasi MP3: 1.1 detik. Perubahan: Disalin dari `assets/sound/macan_tutul.mp3` tanpa pengubahan audio.
 
 ## Merak Hijau — `merak-hijau.mp3`
 

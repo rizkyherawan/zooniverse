@@ -12,13 +12,16 @@ const animalAudioPanel=x=>{
     <div class="animal-audio-heading"><span class="animal-audio-icon">${ic('sound')}</span><div><h3>Suara satwa</h3><p>Rekaman asli belum tersedia untuk spesies ini.</p></div></div>
     <a href="#eksplorasi" data-a="audioBrowse" class="animal-audio-link">Jelajahi satwa dengan rekaman suara ${ic('arrow','h-4 w-4')}</a>
   </section>`;
+  const creditParts=[esc(a.author)];
+  if(a.source)creditParts.push(`<a href="${esc(a.source)}" target="_blank" rel="noopener noreferrer">Rekaman sumber</a>`);
+  creditParts.push(a.licenseUrl?`<a href="${esc(a.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(a.license)}</a>`:esc(a.license));
   return `<section class="animal-audio" aria-label="Rekaman suara ${esc(x.n)}">
     <div class="animal-audio-heading"><span class="animal-audio-icon">${ic('sound')}</span><div><h3>Dengarkan ${esc(x.n)}</h3><p>${esc(a.label)}</p></div></div>
-    <div class="animal-audio-line"><span class="animal-audio-tag"><span></span> Rekaman asli</span><span>${esc(a.duration)} detik</span>${a.educationOnly?'<span class="animal-audio-nc" title="Hanya untuk penggunaan nonkomersial">Nonkomersial</span>':''}</div>
+    <div class="animal-audio-line"><span class="animal-audio-tag"><span></span> ${a.localAsset?'Rekaman lokal':'Rekaman asli'}</span><span>${esc(a.duration)} detik</span>${a.educationOnly?'<span class="animal-audio-nc" title="Hanya untuk penggunaan nonkomersial">Nonkomersial</span>':''}</div>
     <audio data-animal-audio controls preload="metadata" src="${esc(a.file)}" aria-label="Putar rekaman ${esc(x.n)}">Browser tidak mendukung audio. <a href="${esc(a.file)}">Buka berkas MP3.</a></audio>
     <div class="animal-audio-status" role="status" aria-live="polite">Tekan putar untuk mendengarkan.</div>${a.educationOnly?'<p class="animal-audio-taxon">Lisensi khusus demo nonkomersial; tidak untuk penggunaan berbayar.</p>':''}
     <p class="animal-audio-taxon"><i>${esc(a.taxon)}</i> · ${esc(a.scope)}</p>
-    <details class="animal-audio-credit"><summary>Sumber & lisensi</summary><p>${esc(a.author)} · <a href="${esc(a.source)}" target="_blank" rel="noopener noreferrer">Rekaman sumber</a> · <a href="${esc(a.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(a.license)}</a></p><p>${esc(a.modifications)}</p><a href="${esc(a.file)}" download>Unduh MP3</a></details>
+    <details class="animal-audio-credit"><summary>Sumber & lisensi</summary><p>${creditParts.join(' · ')}</p><p>${esc(a.modifications)}</p><a href="${esc(a.file)}" download>Unduh MP3</a></details>
   </section>`;
 };
 function animalAudioStatus(a,message,error=false){
