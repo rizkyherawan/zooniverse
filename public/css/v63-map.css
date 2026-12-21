@@ -1,0 +1,175 @@
+/* Living Habitats 6.3 – clean Forest Serenity UI, detailed SVG art. */
+.map63-wrap{max-width:1536px}
+.map63-layout{grid-template-columns:minmax(0,1fr) 310px;gap:19px}
+.map63-layout.map63-wide{grid-template-columns:minmax(0,1fr)}
+.map63-wide .z6-plan-side{display:grid;grid-template-columns:1fr 1fr}
+.map63-card .z6-map-bar{padding:20px 20px 14px;gap:12px;align-items:center}
+.map63-status{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:650;color:#347958;margin-bottom:5px}
+#map63-live-status{display:inline-flex;align-items:center;gap:6px}
+#map63-live-status::before{content:"";width:7px;height:7px;border-radius:50%;background:#60a878;box-shadow:0 0 0 3px #d5eadc}
+#map63-live-status.paused{color:#788274}
+#map63-live-status.paused::before{background:#88968a;box-shadow:0 0 0 3px #e7ece7}
+.map63-header-actions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:7px}
+.map63-header-actions button{padding:8px 10px}
+.map63-toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:9px;padding:0 20px 13px}
+.map63-mode,.map63-zoom{display:inline-flex;align-items:center;gap:3px;border-radius:11px;border:1px solid var(--line);padding:3px;background:#f3f8f4;white-space:nowrap}
+.map63-mode button,.map63-zoom button,.map63-pause{display:inline-flex;align-items:center;justify-content:center;gap:6px;color:#2d654b;border-radius:8px;padding:7px 11px;font-size:12px;font-weight:600;line-height:1.2;min-height:34px}
+.map63-mode button.active{background:#27674d;color:white;box-shadow:0 2px 6px #123d2d16}
+.map63-mode button:not(.active):hover,.map63-zoom button:hover,.map63-pause:hover{background:#dfede2}
+.map63-zoom button{font-size:20px;min-width:33px;padding:4px}
+.map63-zoom #z6-zoom-label{padding:0 5px;min-width:43px;text-align:center;font-size:12px;color:#456a54;font-weight:650}
+.map63-pause{padding:7px 12px;border:1px solid var(--line);background:white}
+.map63-pause svg{width:16px;height:16px}
+.map63-card .z6-map-board{margin:0 16px;border-radius:15px;background:#e5edd6;border-color:#cbd9bd}
+.map63-map-bottom{padding:13px 20px 9px;align-items:flex-start}
+.map63-hint{font-size:11px;color:#617465}
+.z6-map-legend i.map63-boardwalk{border:1px solid #987e58;background:repeating-linear-gradient(90deg,#d5bd90 0 4px,#957a57 4px 5px)}
+.map63-map-notice{margin:0 20px 13px;font-size:12px;color:#607467;line-height:1.5}
+.map63-pin[data-zroute],.map63-wildlife[data-map-species]{cursor:pointer;outline:none}
+.map63-pin.is-closed{opacity:.55}
+.map63-pin[data-zroute]:hover .map63-pin-halo,.map63-pin[data-zroute]:focus-visible .map63-pin-halo{opacity:.72;stroke:#fff;stroke-width:2}
+.map63-pin.is-selected .map63-pin-halo{animation:map63Pulse 3.5s ease-in-out infinite}
+.map63-wildlife .map63-hit{transition:stroke .18s,fill .18s;fill:transparent}
+.map63-wildlife[data-map-species]:hover .map63-hit,.map63-wildlife[data-map-species]:focus-visible .map63-hit,.map63-wildlife.is-inspected .map63-hit{stroke:#fffde5;stroke-opacity:.87;fill:#fff;fill-opacity:.1;stroke-dasharray:3 4}
+.map63-wildlife.is-inspected .map63-hit{stroke:#f9f1c2;stroke-dasharray:none;stroke-width:2.5}
+.map63-recommended{transition:opacity .22s}
+.map63-habitat-mode .map63-recommended{opacity:0;pointer-events:none}
+.map63-habitat-mode .map63-trails{opacity:.70}
+.map63-habitat-mode .map63-route-flow{animation-play-state:paused!important}
+.map63-route-flow{animation:map63Flow 1.5s linear infinite}
+.map63-water{animation:map63Stream 5s linear infinite}
+@keyframes map63Flow{to{stroke-dashoffset:-44}}
+@keyframes map63Stream{to{stroke-dashoffset:-56}}
+@keyframes map63Pulse{0%,100%{opacity:.16}50%{opacity:.39}}
+.map63-preview *{animation:none!important;transition:none!important}
+.map63-info{background:#f3f8f4;border-top:1px solid #dbe6db;padding:16px 20px 18px}
+.map63-info-top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:12px}
+.map63-info-top h3{font-size:16px;font-weight:700;line-height:1.35;color:#1b5039}
+.map63-info-top p{font-size:12px;color:#687b6c;margin-top:3px}
+.map63-species-picker{min-width:0;width:min(45%,265px)}
+.map63-species-picker select{min-width:0;width:100%;border:1px solid #cadbce;border-radius:9px;background:white;padding:9px 10px;font-size:12px;color:#214d36}
+.map63-species-detail{display:grid;grid-template-columns:130px minmax(0,1fr);align-items:start;gap:15px;padding:12px;background:#fff;border:1px solid #dde9dd;border-radius:13px}
+.map63-detail-photo{width:100%;aspect-ratio:1;overflow:hidden;background:#dce9d9;border-radius:10px;display:grid;place-items:center;color:#54775d}
+.map63-detail-photo img{width:100%;height:100%;object-fit:cover}
+.map63-species-habitat{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:600;color:#5a7463;line-height:1.4}
+.map63-species-habitat>span{width:7px;height:7px;flex:0 0 7px;border-radius:50%}
+.map63-species-content{min-width:0}
+.map63-species-content h4{font-size:21px;line-height:1.25;font-weight:700;color:#173e2c;margin-top:4px}
+.map63-species-content>i{font-size:12px;color:#617465}
+.map63-species-content p{font-size:12px;color:#5d7162;line-height:1.5;margin-top:6px}
+.map63-species-content .map63-motion{color:#325d45}
+.map63-detail-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.map63-action{display:inline-flex;align-items:center;gap:5px;border:1px solid #d5e4d7;border-radius:7px;color:#27674d;background:#f4f9f5;font-size:12px;font-weight:600;padding:7px 9px;text-align:left}
+.map63-action:hover{background:#e3f0e6}
+#map63-audio[hidden]{display:none}
+#map63-audio .animal-audio{margin-top:13px;padding:13px}
+#map63-audio .animal-audio-heading{gap:8px}
+#map63-audio .animal-audio-heading h3{font-size:14px}
+#map63-audio .animal-audio-icon{width:35px;height:35px}
+@media(max-width:1050px){.map63-layout{grid-template-columns:1fr}.map63-layout .z6-plan-side{display:grid;grid-template-columns:1fr 1fr}.map63-wrap{padding-inline:22px}.map63-header-actions button[data-v63="wide"]{display:none}}
+@media(max-width:680px){.map63-wrap{padding:24px 12px 45px}.map63-card .z6-map-bar{padding:14px 12px 11px;align-items:start;gap:8px}.map63-card .z6-map-bar h2{font-size:17px}.map63-card .z6-map-bar p{font-size:11px}.map63-header-actions button{padding:6px 7px;font-size:11px;gap:3px}.map63-toolbar{padding:0 11px 10px;justify-content:start;gap:6px}.map63-mode button,.map63-zoom button,.map63-pause{font-size:11px;padding:6px 7px;min-height:34px}.map63-zoom button{font-size:18px;min-width:30px}.map63-zoom #z6-zoom-label{min-width:35px;font-size:11px;padding:0 2px}.map63-mode,.map63-zoom{gap:0;padding:2px}.map63-pause{margin-left:auto;padding:6px 8px;min-height:37px}.map63-pause svg{width:15px;height:15px}.map63-status{font-size:10px}.map63-card .z6-map-board{margin:0 8px;border-radius:10px}.map63-map-bottom{padding:10px 12px 7px;gap:8px}.map63-map-bottom .z6-map-legend{font-size:10px;gap:6px 12px}.map63-hint{font-size:10px}.map63-map-notice{margin:0 12px 10px;font-size:11px}.map63-info{padding:12px}.map63-info-top{align-items:stretch;flex-direction:column;gap:8px}.map63-species-picker{width:100%}.map63-species-detail{grid-template-columns:75px minmax(0,1fr);padding:8px;gap:10px}.map63-species-content h4{font-size:17px}.map63-species-content p{font-size:11px}.map63-species-habitat{font-size:10px}.map63-detail-actions{gap:5px}.map63-action{font-size:11px;padding:6px}.map63-action svg{width:13px;height:13px}.map63-layout .z6-plan-side,.map63-wide .z6-plan-side{display:flex;flex-direction:column;gap:12px}.map63-layout{gap:12px}.z6-map-note{margin-top:10px;padding:12px}.map63-detail-photo{aspect-ratio:1}}
+@media(prefers-reduced-motion:reduce){.map63-pin.is-selected .map63-pin-halo,.map63-water,.map63-route-flow{animation:none!important}.map63-recommended,.map63-wildlife .map63-hit{transition:none}}
+
+/* The inspected label changes color instead of drawing a distracting rectangle
+   around the animal. Fixed hit targets still allow comfortable taps. */
+.map63-wildlife.is-inspected .map63-hit{stroke:transparent;fill:transparent}
+.map63-wildlife.is-inspected .map63-spec-label{fill:#24563e;stroke:#f7ffe7;stroke-width:1.8}
+.map63-wildlife.is-inspected .map63-spec-text{fill:#fffde8}
+.map63-wrap .v4-heading{margin-bottom:20px}
+@media(min-width:1051px){.map63-wrap{padding-top:25px}.map63-card .z6-map-bar{padding-top:16px;padding-bottom:10px}.map63-card #msvg{max-height:min(68vh,740px)}.map63-wide .map63-card #msvg{max-height:none}}
+
+.map63-focus-picker{display:flex;flex:0 1 169px;min-width:106px}
+.map63-focus-picker select{width:100%;min-width:0;background:#f3f8f4;border:1px solid var(--line);border-radius:9px;padding:9px 8px;font-size:12px;font-weight:600;color:#2d654b;text-overflow:ellipsis}
+@media(min-width:1051px){.map63-card #msvg{width:min(100%,102vh,1110px);height:auto;max-height:none;margin-inline:auto}.map63-wide .map63-card #msvg{width:100%}}
+@media(max-width:680px){.map63-focus-picker{flex:1 1 115px;min-width:115px}.map63-focus-picker select{font-size:11px;padding:8px 6px;min-height:37px}}
+
+/* V6.4: static map terrain; only an actively inspected sprite moves. */
+.map64-svg{background:#e5edd6;font-family:Inter,Arial,sans-serif}
+.map64-svg .map63-pin-halo,.map64-svg .map63-route-flow,.map64-svg .map63-water{animation:none!important}
+.map64-svg .map63-recommended{transition:none}
+.map64-svg .map64-sprite,.map64-svg .map64-fx{transform-box:fill-box;transform-origin:center}
+.map64-svg [data-kind="jati"] .map64-sprite,.map64-svg [data-kind="mangrove"] .map64-sprite,.map64-svg [data-kind="edelweiss"] .map64-sprite{transform-origin:50% 96%}
+.map64-svg .map64-acting .map64-sprite{will-change:transform}
+.map64-svg .map64-acting .map64-fx{will-change:transform,opacity}
+.map64-svg .map63-hit{transition:none}
+.map64-svg .map63-wildlife[data-map-species]:focus-visible .map63-hit{stroke:#fff;stroke-width:3.5;stroke-dasharray:5 4}
+.map64-replay{background:#25634a;color:#fff;border-color:#25634a}
+.map64-replay:hover{background:#164a35}
+.map64-sound-toggle[aria-pressed="true"]{background:#e0efe4;border-color:#81ad91;color:#174b34}
+@media(max-width:680px){.map64-sound-toggle{margin-left:0;flex:0 0 auto}}
+
+/* V6.5 | Living habitat: animate only the local sprite transform, not terrain,
+   paths, hit targets, labels, or filters. The child handles distinct one-shot
+   attractions, so the idle pose is frozen and resumes without resetting. */
+.map65-idle{transform-box:fill-box;transform-origin:center;animation:map65-breathe 4s ease-in-out infinite;animation-play-state:paused}
+.map65-limb{transform-box:view-box;animation-play-state:paused}
+#msvg.map65-running:not(.map65-dragging) .map65-idle,#msvg.map65-running:not(.map65-dragging) .map65-limb{animation-play-state:running}
+#msvg .map64-acting .map65-idle{animation-play-state:paused!important}
+#msvg .map64-acting .map65-limb{animation-play-state:running!important}
+#msvg:not(.map65-running) .map65-limb{animation-play-state:paused!important}
+.map64-svg [data-kind="tiger"] .map65-idle{animation-name:map65-prowl;animation-duration:6.2s;animation-delay:-1.1s}
+.map64-svg [data-kind="komodo"] .map65-idle{animation-name:map65-crawl;animation-duration:5.4s;animation-delay:-2s}
+.map64-svg [data-kind="croc"] .map65-idle{animation-name:map65-swim;animation-duration:7.2s;animation-delay:-1s}
+.map64-svg [data-kind="whale"] .map65-idle{animation-name:map65-whale;animation-duration:7.6s;animation-delay:-3.2s}
+.map64-svg [data-kind="turtle"] .map65-idle{animation-name:map65-turtle;animation-duration:6.7s;animation-delay:-1.7s}
+.map64-svg [data-kind="eagle"] .map65-idle{animation-name:map65-fly;animation-duration:5.5s;animation-delay:-2.3s}
+.map64-svg [data-kind="myna"] .map65-idle{animation-name:map65-hop;animation-duration:3.6s;animation-delay:-1.4s}
+.map64-svg [data-kind="monkey"] .map65-idle{animation-name:map65-monkey;animation-duration:4.8s;animation-delay:-.7s}
+.map64-svg [data-kind="rafflesia"] .map65-idle{animation-name:map65-breathe;animation-duration:4.7s;animation-delay:-2s}
+.map64-svg [data-kind="jati"] .map65-idle,.map64-svg [data-kind="edelweiss"] .map65-idle,.map64-svg [data-kind="mangrove"] .map65-idle{transform-origin:50% 95%;animation-name:map65-sway;animation-duration:4.4s}
+.map64-svg [data-kind="mangrove"] .map65-idle{animation-delay:-2.2s;animation-duration:5.2s}
+.map64-svg [data-kind="edelweiss"] .map65-idle{animation-delay:-1s;animation-duration:3.9s}
+.map64-svg [data-kind="eagle"] .map65-left{transform-origin:55% 43%;animation:map65-left-wing 1.5s ease-in-out infinite}
+.map64-svg [data-kind="eagle"] .map65-right{transform-origin:65% 52%;animation:map65-right-wing 1.5s ease-in-out infinite}
+.map64-svg [data-kind="turtle"] .map65-left{transform-origin:35% 24%;animation:map65-left-fin 2.1s ease-in-out infinite}
+.map64-svg [data-kind="turtle"] .map65-right{transform-origin:65% 24%;animation:map65-right-fin 2.1s ease-in-out infinite}
+.map64-svg .map65-limb{animation-play-state:paused}
+@keyframes map65-prowl{0%,100%{transform:translate(-6px,0) rotate(-.5deg)}12%{transform:translate(-3px,-2.5px) rotate(.7deg)}25%{transform:translate(2px,0) rotate(-.7deg)}37%{transform:translate(7px,-2.5px) rotate(.8deg)}50%{transform:translate(11px,0)}64%{transform:translate(7px,-2px) rotate(-.7deg)}82%{transform:translate(0,-1px) rotate(.6deg)}}
+@keyframes map65-crawl{0%,100%{transform:translate(-5px,0) rotate(-1.5deg)}25%{transform:translate(3px,-1px) rotate(1.3deg)}50%{transform:translate(10px,0) rotate(-1.3deg)}75%{transform:translate(3px,1px) rotate(1deg)}}
+@keyframes map65-swim{0%,100%{transform:translate(-7px,-1px) rotate(-2deg)}50%{transform:translate(10px,2px) rotate(2deg)}}
+@keyframes map65-whale{0%,100%{transform:translate(-10px,0) rotate(-3deg)}50%{transform:translate(15px,-4px) rotate(3deg)}}
+@keyframes map65-turtle{0%,100%{transform:translate(-6px,3px) rotate(-5deg)}50%{transform:translate(9px,-11px) rotate(5deg)}}
+@keyframes map65-fly{0%,100%{transform:translate(-7px,3px) rotate(-3deg)}50%{transform:translate(8px,-11px) rotate(3deg)}}
+@keyframes map65-hop{0%,24%,100%{transform:translate(0,0)}11%{transform:translate(4px,-7px) rotate(4deg)}55%{transform:translate(0,0)}65%{transform:translate(-4px,-4px) rotate(-5deg)}76%{transform:translate(0,0)}}
+@keyframes map65-monkey{0%,100%{transform:translate(-2px,0) rotate(-2deg)}35%{transform:translate(3px,-4px) rotate(3deg)}65%{transform:translate(2px,-1px) rotate(-1deg)}}
+@keyframes map65-breathe{0%,100%{transform:scale(.985)}50%{transform:scale(1.035)}}
+@keyframes map65-sway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
+@keyframes map65-left-wing{0%,100%{transform:rotate(-4deg) scaleY(1)}50%{transform:rotate(11deg) scaleY(.87)}}
+@keyframes map65-right-wing{0%,100%{transform:rotate(4deg) scaleY(1)}50%{transform:rotate(-11deg) scaleY(.87)}}
+@keyframes map65-left-fin{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(15deg)}}
+@keyframes map65-right-fin{0%,100%{transform:rotate(4deg)}50%{transform:rotate(-15deg)}}
+
+/* Habitat catalog is independent of route selection. */
+.map65-catalog{border-top:1px solid var(--line);padding:20px;background:#fff;border-radius:0 0 18px 18px;scroll-margin-top:90px}
+.map65-catalog-head{display:flex;align-items:start;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.map65-catalog-head h3{color:var(--forest-900);font-size:18px;font-weight:700}
+.map65-catalog-head p{color:var(--muted);font-size:12px;margin-top:4px}
+.map65-zone-tabs{display:flex;flex-wrap:wrap;gap:7px;margin:13px 0}
+.map65-zone-tab{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#f6faf7;color:#27674d;border-radius:9px;padding:8px 10px;font-size:12px;font-weight:600;text-align:left}
+.map65-zone-tab small{font-size:11px;opacity:.85}
+.map65-zone-tab[aria-pressed="true"]{background:#27674d;color:white;border-color:#27674d}
+.map65-zone-tab:hover:not([aria-pressed="true"]){background:#e8f4ec}
+.map65-zone-summary{font-size:12px;color:var(--muted);margin-bottom:10px}
+.map65-zone-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(190px,100%),1fr));gap:7px;max-height:358px;overflow-y:auto;overscroll-behavior:contain;padding:2px 4px 2px 2px}
+.map65-catalog-item{display:flex;align-items:center;gap:9px;min-width:0;padding:6px;border:1px solid var(--line);background:#f8fbf8;border-radius:9px;color:var(--forest-900)}
+.map65-catalog-item:hover{border-color:#9cc7af;background:#edf6ef}
+.map65-catalog-item img,.map65-catalog-item .map65-empty-photo{width:52px;height:46px;flex:0 0 52px;border-radius:6px;object-fit:contain;background:#e0eee2}
+.map65-empty-photo{display:grid;place-items:center}
+.map65-catalog-item div{min-width:0;flex:1}
+.map65-catalog-item strong{font-size:12px;line-height:1.35;display:block;overflow-wrap:anywhere}
+.map65-catalog-item i{font-size:10px;line-height:1.25;color:var(--muted);display:block;overflow-wrap:anywhere}
+.map65-catalog-item small{font-size:10px;display:block;line-height:1.35;color:#397453;margin-top:3px}
+.map65-zone-choice-wrap .z6-zone-choice{margin:0}
+.map65-zone-choice-wrap .map65-zone-open{display:block;text-align:left;padding:4px 4px 2px 12px;color:#27674d;font-weight:600;font-size:11px}
+.map65-zone-open:hover{text-decoration:underline}
+@media(max-width:680px){.map65-catalog{padding:13px}.map65-catalog-head h3{font-size:16px}.map65-zone-tabs{gap:5px}.map65-zone-tab{padding:7px 8px;font-size:11px}.map65-zone-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-height:390px}.map65-catalog-item{gap:5px;padding:5px}.map65-catalog-item img,.map65-catalog-item .map65-empty-photo{width:36px;height:38px;flex-basis:36px}.map65-catalog-item strong{font-size:11px}.map65-catalog-item i{font-size:9px}}
+
+/* Four clipped leg regions use the same source sprite. Small opposing
+   rotations make the stride visible, without replacing the realistic art. */
+.map64-svg [data-kind="tiger"] .map65-hindNear{transform-origin:24% 44%;animation:map65-step-a 1.42s ease-in-out infinite}
+.map64-svg [data-kind="tiger"] .map65-hindFar{transform-origin:37% 50%;animation:map65-step-b 1.42s ease-in-out infinite}
+.map64-svg [data-kind="tiger"] .map65-frontNear{transform-origin:72% 46%;animation:map65-step-b 1.42s ease-in-out infinite}
+.map64-svg [data-kind="tiger"] .map65-frontFar{transform-origin:62% 49%;animation:map65-step-a 1.42s ease-in-out infinite}
+.map64-svg [data-kind="tiger"] .map65-limb{animation-play-state:paused}
+@keyframes map65-step-a{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg)}}
+@keyframes map65-step-b{0%,100%{transform:rotate(4deg)}50%{transform:rotate(-3deg)}}

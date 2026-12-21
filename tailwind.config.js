@@ -1,13 +1,13 @@
 /** Konfigurasi Tailwind. Warna mengikuti design system Zooniverse. */
 module.exports = {
-  content: ['./index.html', './js/**/*.js'],
+  content: ['./public/index.html', './public/js/**/*.js'],
   theme: {
     extend: {
       colors: {
-        g9: '#14452F', g7: '#1F6B45', g5: '#2E8B57', g1: '#E3F2E9', // hijau hutan
-        y6: '#B8821F', y5: '#D9A441', y1: '#FBEFD2',                // kuning sawo
-        tx: '#1C2B24', mu: '#5C6B63', bd: '#DCE3DD',                // teks, teks redup, garis
-        sage: '#F1F6F0',                                            // latar seksi selang-seling
+        g9: '#123D2D', g7: '#27674D', g5: '#62A784', g1: '#E8F4EC', // hijau hutan
+        y6: '#3C8564', y5: '#B2DCC3', y1: '#D1EBDA',                // aksen mint
+        tx: '#173B2B', mu: '#536C5F', bd: '#DAE8DF',                // teks, teks redup, garis
+        sage: '#F5FAF7',                                            // latar seksi selang-seling
       },
     },
   },

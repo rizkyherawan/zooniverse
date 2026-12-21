@@ -1,0 +1,40 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),os=require('node:os');
+const dir=fs.mkdtempSync(path.join(os.tmpdir(),'zv4-test-'));process.env.ZOONIVERSE_DB=path.join(dir,'test.db');process.env.DATA_MODE='sqlite';delete process.env.VERCEL;
+const {createServer}=require('../server/local.cjs'),{today}=require('../server/service.cjs'),{getStore}=require('../server/store.cjs');
+const server=createServer();
+let url,guest,admin,booking;
+async function req(action,data,cookie='',params={}){const query=new URLSearchParams({action,...params});const r=await fetch(url+'/api/service?'+query,{method:data===undefined?'GET':'POST',body:data===undefined?undefined:JSON.stringify(data),headers:{...(data===undefined?{}:{'Content-Type':'application/json'}),...(cookie?{Cookie:cookie}:{})}});return {status:r.status,body:await r.json(),cookie:r.headers.get('set-cookie')?.split(';')[0]}}
+test.before(async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));url='http://127.0.0.1:'+server.address().port});
+test.after(async()=>{await new Promise(r=>server.close(r));getStore().close();fs.rmSync(dir,{recursive:true,force:true})});
+test('catalog, static assets and login',async()=>{let r=await req('catalog');assert.equal(r.status,200);assert.equal(r.body.data.species.length,56);assert.equal(r.body.data.zones.length,5);for(const s of r.body.data.species){assert.ok(s.photos.length,s.id);for(const p of s.photos)assert.ok(fs.existsSync(path.join(__dirname,'../public',p)),p);}
+ assert.equal((await fetch(url+'/')).status,200);assert.equal((await fetch(url+'/server/seed.json')).status,404);assert.equal((await req('admin')).status,401);
+ let a=await req('login',{email:'admin@zooniverse.test',password:'AdminDemo2026!'});assert.equal(a.body.data.user.role,'admin');admin=a.cookie;let g=await req('login',{email:'guest@zooniverse.test',password:'GuestDemo2026!'});assert.equal(g.body.data.user.role,'guest');guest=g.cookie;assert.equal((await req('admin',undefined,guest)).status,403);assert.equal((await req('mutate',{collection:'zones',op:'update',data:{id:'savana'}},guest)).status,403);
+ assert.equal((await req('register',{email:'new@example.com',password:'VeryGood123!',role:'admin'})).body.data.user.role,'guest');
+});
+test('booking calculations, idempotency and authorization',async()=>{let r=await req('reserve',{date:today(),quantity:2,zones:['savana','pesisir'],requestId:'test-booking-00000001',total:1},guest);assert.equal(r.status,200);booking=r.body.data;assert.equal(booking.total,80000);assert.equal(booking.paymentStatus,'not_collected');assert.equal((await req('reserve',{date:today(),quantity:2,zones:['savana','pesisir'],requestId:'test-booking-00000001'},guest)).body.data.id,booking.id);
+ assert.equal((await req('reserve',{date:today(),quantity:3,zones:['savana','pesisir'],requestId:'test-booking-00000001'},guest)).status,409);
+ assert.equal((await req('transition',{id:booking.id,status:'confirmed'},guest)).status,409);
+ assert.equal((await req('bookings',undefined,guest)).body.data.length,1);
+ assert.equal((await req('transition',{id:booking.id,status:'confirmed'},admin)).body.data.status,'confirmed');
+ assert.equal((await req('transition',{id:booking.id,status:'checked-in'},admin)).body.data.status,'checked-in');
+ assert.equal((await req('transition',{id:booking.id,status:'cancelled'},admin)).status,409);
+});
+test('quota atomicity, cancellation, race, CRUD',async()=>{const catalog=(await req('catalog')).body.data,z=catalog.zones.find(x=>x.id==='pegunungan');
+ assert.equal((await req('mutate',{collection:'zones',op:'update',data:{id:z.id,d:z.d,price:12345,capacity:3,active:true}},admin)).status,200);
+ const make=i=>req('reserve',{date:today(),quantity:3,zones:[z.id],requestId:'test-concurrent-00000'+i},guest);
+ const rs=await Promise.all([make(1),make(2)]);assert.deepEqual(rs.map(x=>x.status).sort(),[200,409]);const b=rs.find(x=>x.status===200).body.data;assert.equal(b.total,37035);assert.equal((await req('transition',{id:b.id,status:'cancelled'},guest)).status,200);
+ const av=await req('availability',undefined,'',{date:today()});assert.equal(av.body.data.find(x=>x.zoneId===z.id).available,3);
+ const x={...catalog.species[0],id:'test-species',n:'Spesies tes'};assert.equal((await req('mutate',{collection:'species',op:'create',data:x},admin)).status,200);assert.equal((await req('mutate',{collection:'species',op:'update',data:{...x,n:'Nama berubah'}},admin)).status,200);assert.ok((await req('catalog')).body.data.species.some(s=>s.id===x.id&&s.n==='Nama berubah'));
+ assert.equal((await req('mutate',{collection:'species',op:'delete',id:x.id},admin)).status,200);assert.ok(!(await req('catalog')).body.data.species.some(s=>s.id===x.id));
+ assert.ok((await req('admin',undefined,admin)).body.data.audit.length>=6);
+ assert.equal((await req('logout',{},guest)).status,200);assert.equal((await req('bookings',undefined,guest)).status,401);
+});
+test('public guide and planner use database catalog, invalid preferences safely rejected',async()=>{
+ let response=await req('guide',{question:'Apa makanan Komodo?',context:null});assert.equal(response.status,200);assert.match(response.body.data.text,/Karnivora/i);
+ response=await req('guide',{question:'Bagaimana habitatnya?',context:'komodo'});assert.equal(response.body.data.action,'map');
+ assert.equal((await req('guide',{question:'',context:null})).status,400);
+ const c=(await req('catalog')).body.data,z=c.zones.find(z=>z.id==='pegunungan');
+ const r=await req('planner',{minutes:100,budget:100000,visitors:2,interest:'all',required:z.id});assert.equal(r.status,200);
+ assert.ok(r.body.data.best);assert.ok(r.body.data.best.ids.includes(z.id));assert.equal(r.body.data.best.price,c.zones.filter(z=>r.body.data.best.ids.includes(z.id)).reduce((s,z)=>s+z.price,0)*2);
+ assert.ok((await req('planner',{minutes:-1,budget:1000,visitors:1,interest:'all'})).body.data.error);
+});

@@ -1,14 +1,26 @@
 {
-  "name": "zooniverse",
-  "version": "1.0.0",
-  "description": "Website informasi flora dan fauna Zooniverse (HTML, Tailwind CSS, JavaScript)",
+  "name": "zooniverse-v6",
+  "version": "6.5.0",
+  "description": "Zooniverse — living habitats, complete species gallery, curated photos and authentic wildlife audio",
   "private": true,
   "scripts": {
-    "build:css": "tailwindcss -c tailwind.config.js -i src/tailwind.input.css -o css/tailwind.css --minify",
-    "watch:css": "tailwindcss -c tailwind.config.js -i src/tailwind.input.css -o css/tailwind.css --watch",
-    "foto": "python tools/ambil-foto.py"
+    "build:css": "tailwindcss -c tailwind.config.js -i src/tailwind.input.css -o public/css/tailwind.css --minify",
+    "watch:css": "tailwindcss -c tailwind.config.js -i src/tailwind.input.css -o public/css/tailwind.css --watch",
+    "start": "node server/local.cjs",
+    "dev": "node --watch server/local.cjs",
+    "build": "npm run build:css",
+    "test": "node --test tests/*.test.cjs",
+    "seed:firebase": "node scripts/setup-firebase.cjs seed",
+    "admin:firebase": "node scripts/setup-firebase.cjs admin",
+    "audio:commercial": "node scripts/audio-commercial.cjs"
   },
   "devDependencies": {
     "tailwindcss": "3.4.17"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "firebase-admin": "14.7.0"
   }
 }
