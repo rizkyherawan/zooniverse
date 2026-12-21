@@ -4,31 +4,13 @@ Proyek edukasi flora & fauna UTY, upgrade dari V5 yang mengembalikan peta ilustr
 
 ## Pembaruan V6.5 — Living Wildlife
 
-<<<<<<< HEAD
-```
-index.html            kerangka halaman (navbar, footer, tempat konten)
-css/tailwind.css      hasil build Tailwind (sudah jadi, tidak perlu diedit)
-css/style.css         CSS tambahan: font lokal, fokus, animasi
-js/fotos.js           daftar foto lokal (diisi oleh tools/ambil-foto.py)
-js/data.js            zona, fasilitas, jadwal, artikel, status konservasi, glosarium
-js/spesies.js         56 spesies: taksonomi, deskripsi, habitat, ekosistem, fakta
-js/components.js      kartu, breadcrumb, ikon, pemuat foto
-js/peta.js            peta zona ilustratif (SVG), zoom, geser, rute
-js/pages.js           semua halaman dan kuis
-js/app.js             tombol, event, router, inisialisasi
-assets/fonts/         Inter dan Poppins
-assets/img/           tempat foto spesies
-assets/sound/         berkas suara satwa (mis. harimau_sumatera.mp3)
-tools/                skrip pengunduh foto
-tailwind.config.js    warna dan pengaturan Tailwind
-=======
 - **Hero hijau jade tua** dengan judul putih dan aksen hijau muda, ruang tulisan luas dan foto terpisah dari teks. **18 foto pilihan** lanskap mendekati 3:2 menampilkan subjek utuh (bukan potret yang terpotong); berganti otomatis setiap 3 detik. `object-fit: contain` mempertahankan gambar asli tanpa zoom, crop, atau latar blur. Foto katalog lainnya tidak dihapus, tetapi tidak dipaksakan masuk carousel.
 - **56/56 spesies** memiliki foto galeri beranda. Empat yang sebelumnya tidak diberi preview (Arwana Asia, Macan Dahan Sunda, Raja Laut, Sanca Kembang) dipulihkan menggunakan foto lokal yang tersedia. Raja Laut adalah spesimen museum dan Macan Dahan Sunda memakai dokumentasi lapangan, bukan foto studio. Foto referensi ditandai sesuai metadata. Jika thumbnail gagal, gunakan foto penuh atau alternatif milik spesies yang sama; spesies baru tanpa foto tetap ditandai apa adanya.
 - **Habitat hidup:** 12 sprite WebP naturalistik punya animasi idle berbeda, termasuk langkah kaki harimau berlapis dan gerak komodo secara stilisasi, kepakan sayap elang berlapis, sirip renang penyu, gerak hiu paus, lompatan jalak, ayunan bekantan serta goyangan flora. Saat diketuk, terjadi atraksi lain (auman/cakar visual, salto, terbang tinggi, berenang, kilau bunga). Setelah selesai kembali ke idle. Ilustrasi dibuat dengan AI; gerakan merupakan efek edukasi 2D, bukan rekaman biologis atau animasi anatomis akurat.
 - **Ringan:** aset peta lokal WebP (terrain + 12 sprite sekitar 602 KB), lapisan kaki/sayap/sirip memanfaatkan ulang gambar yang sama, tidak ada video/GIF tambahan atau filter bergerak. Animasi transform dijeda ketika keluar viewport/tab disembunyikan, saat drag, melalui tombol Jeda animasi atau bila preferensi OS mengurangi gerakan. Rute diubah pada overlay saja. Zoom, drag satu update per frame, peta lebar, mode tampilan, dan unduh SVG mandiri tetap ada.
 - **Daftar spesies per habitat kembali:** klik titik habitat atau tombol Lihat spesies, lalu telusuri seluruh flora/fauna habitat tersebut. Daftar dapat juga dipilih secara independen tanpa mengubah rute. Setiap spesies menautkan langsung ke profil. Jumlah mengikuti katalog/database aktif.
 - Tombol **Suara nonaktif/aktif** memberi opsi mendengarkan cuplikan rekaman asli hingga 5 detik apabila satwa memiliki rekaman. Suara hanya dimulai setelah tindakan pengguna; pemutar penuh tersedia di detail.
-- **16 rekaman asli lokal**, termasuk 5 tambahan: buaya muara, kakatua jambul kuning, katak merah, katak pohon terbang, merak hijau. Lima tambahan berlisensi CC BY-NC 4.0, sehingga khusus prototipe akademik nonkomersial. Tombol pemutar menyatakan lisensi. Tidak ada suara generik atau tiruan satwa. Audio lapangan dapat memuat suara latar; Gajah Sumatera masih memakai referensi Gajah Asia, bukan konfirmasi subspesies.
+- **25 rekaman audio lokal**, terdiri dari 16 rekaman kurasi (termasuk 5 berlisensi CC BY-NC 4.0) ditambah 9 berkas suara lokal dari `assets/sound/` (`babirusa`, `badak-sumatera`, `bekantan`, `beruang-madu`, `cenderawasih-besar`, `hiu-paus`, `kobra-raja`, `komodo`, `macan-tutul-jawa`). Semua tambahan lokal ditandai nonkomersial (lisensi sumber belum diaudit). Tombol pemutar menyatakan lisensi. Tidak ada suara generik atau tiruan satwa. Audio lapangan dapat memuat suara latar; Gajah Sumatera masih memakai referensi Gajah Asia dan Badak Sumatera memakai referensi umum badak, bukan konfirmasi subspesies.
 - **Sebelum penggunaan komersial** (tiket berbayar nyata, monetisasi, dan sebagainya): buat salinan proyek, jalankan `npm run audio:commercial` di folder salinan untuk menghapus lima rekaman NC dari file dan manifest. Cek juga kredit foto dan ketentuan hosting. Jangan gunakan sumber NC dalam deployment komersial tanpa izin. Data tiket masih simulasi.
 - Tidak ada perubahan skema database. Login, profil, Zoo Guide, Bandingkan, Rencana Kunjungan, CRUD, tiket dan ZooQuest dipertahankan.
 
@@ -64,7 +46,6 @@ Sumber, nama takson, durasi, lisensi dan pengubahan audio tercantum dalam `publi
 ```bat
 node -v
 npm start
->>>>>>> dac6996d8aeb99c14bb61545fa58c6769d4cf8f3
 ```
 
 5. Buka **http://127.0.0.1:3000**. Tekan Ctrl+C di terminal untuk menghentikan.
@@ -110,12 +91,6 @@ Paspor dan favorit tidak lagi ditampilkan. Endpoint/database legacy tetap tersed
 
 ### Demo V6 yang disarankan
 
-<<<<<<< HEAD
-- Data spesies, zona, jadwal, dan artikel adalah data contoh.
-- Pemutar suara di halaman detail fauna mendukung berkas audio lokal melalui properti `a` di `js/spesies.js` (sudah terpasang untuk Harimau Sumatera di `assets/sound/harimau_sumatera.mp3`); spesies lain dengan `a:1` masih memakai pemutar contoh.
-- Peta zona berupa ilustrasi SVG. Tombol unduh menyimpan petanya sebagai berkas SVG.
-- Foto dari Wikipedia dan Wikimedia Commons memakai lisensi masing-masing, lihat `assets/img/CREDITS.md` setelah foto diunduh.
-=======
 1. Buka Beranda, tunggu 3 detik dan uji jeda/prev/next.
 2. Buka Peta & Rute. Klik zona, kosongkan/pilih semua, perbesar dan seret peta, jeda animasi. Lihat urutan dan jarak.
 3. Buka Zoo Guide, tanya “Apa makanan Komodo?” lalu “Bagaimana habitatnya?”
@@ -225,11 +200,10 @@ Lihat [docs/ARSITEKTUR_BACKEND.md](docs/ARSITEKTUR_BACKEND.md) untuk skema datab
 - 18 pengujian otomatis lulus pada Node.js 24: katalog, akun, RBAC, CRUD, harga, idempotensi, kuota bersamaan, grading kuis, peringkat opt-in, semua 31 kombinasi rute, tanya jawab kontekstual, dan rekomendasi dalam batas waktu/biaya.
 - Lihat laporan pengujian V6.5 untuk hasil Chromium headless, 56 foto galeri, 18 carousel, animasi dan interaksi peta, daftar lima habitat, audio, serta ekspor SVG. Fitur backend diperiksa oleh pengujian Node.js. Tidak diuji pada perangkat Android/iOS fisik.
 - Cloud belum dipasang pada akun Firebase/Vercel pengguna; pengujian end-to-end cloud harus dilakukan setelah konfigurasi.
-- V6.5 menyertakan 16 rekaman asli (11 awal + 5 khusus nonkomersial); spesies lainnya belum mempunyai audio yang cocok dan dapat digunakan. Data spesies, jadwal, kontak, alamat dan denah adalah data edukasi/prototipe. Periksa ulang status IUCN dan fakta ilmiah sebelum publikasi.
+- V6.5 menyertakan 25 rekaman audio lokal (16 rekaman kurasi + 9 tambahan lokal dari `assets/sound/` yang ditandai nonkomersial); spesies lainnya belum mempunyai audio yang cocok dan dapat digunakan. Data spesies, jadwal, kontak, alamat dan denah adalah data edukasi/prototipe. Periksa ulang status IUCN dan fakta ilmiah sebelum publikasi.
 - Kredit foto asli tersedia di `public/assets/img/CREDITS.md`. Jangan gunakan untuk penjualan sungguhan sebelum audit lisensi, atribusi, dan hak penggunaan komersial setiap foto.
 - Jangan menyimpan rahasia dalam Git, JS browser, atau folder public. Jangan upload file .data, .env, atau service-account.json.
 
 - Guide hanya merespons data katalog/aturan yang dikenal; bukan chatbot AI umum. Planner menggunakan estimasi durasi dan tarif simulasi, tidak memeriksa ketersediaan kuota hingga pemesanan. Peta bukan GPS.
 - Peringkat bersifat opt-in dan berbasis skor terbaik per kategori pada 5 soal. Pengguna dapat mencari jawaban dalam katalog; sistem bukan ujian proctored.
 - Backend demo memuat dokumen pribadi pengguna dan agregat admin dalam satu permintaan; untuk skala produksi perlu pagination, agregasi terindeks, rate limit terdistribusi, monitoring dan pengujian keamanan. Mode Firebase belum diuji dengan akun nyata.
->>>>>>> dac6996d8aeb99c14bb61545fa58c6769d4cf8f3

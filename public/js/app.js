@@ -3,15 +3,6 @@
 const toast=(m,t='info')=>{const c={berhasil:'border-[#2E7D32]',peringatan:'border-[#F9A825]',info:'border-[#1565C0]'}[t],d=document.createElement('div');d.className=`rounded-lg border-l-4 ${c} bg-white px-4 py-3 text-sm shadow-lg`;d.textContent=m;$('#ts').append(d);setTimeout(()=>d.remove(),3500)};
 const modal=()=>{$('#md').innerHTML=`<div data-a="mc" data-v="bg" class="fixed inset-0 z-50 grid place-items-center bg-black/60 p-4"><div role="dialog" aria-modal="true" aria-labelledby="mt" class="w-full max-w-lg rounded-3xl bg-white p-8"><h2 id="mt" class="text-2xl font-semibold">Panduan Singkat</h2><ul class="mt-5 space-y-4">${[['search','Cari spesies','Ketik nama satwa atau tumbuhan di kolom pencarian.'],['sound','Dengarkan suara satwa','Buka halaman detail fauna, lalu tekan tombol putar.'],['pin','Lihat lokasi di peta','Setiap spesies punya tombol menuju zonanya di Peta Zona.']].map(([i,t,d])=>`<li class="flex gap-3"><span class="mt-1 text-g7">${ic(i)}</span><span><b class="block text-g9">${t}</b><span class="text-mu">${d}</span></span></li>`).join('')}</ul><button id="mo" data-a="mc" class="${BP} mt-7 w-full">Mengerti</button></div></div>`;$('#mo').focus()};
 const mc=()=>{$('#md').innerHTML=''};
-<<<<<<< HEAD:js/app.js
-const AU={t:0,s:0,el:null,raf:0};
-const fmtT=s=>{if(!isFinite(s)||s<0)return'--:--';const m=Math.floor(s/60),d=Math.floor(s%60);return String(m).padStart(2,'0')+':'+String(d).padStart(2,'0')};
-const syncAu=a=>{const p=$('#ap'),t=$('#at'),ab=$('#ab'),b=$('#apb'),dur=isFinite(a.duration)&&a.duration>0?a.duration:0,cur=Math.min(a.currentTime||0,dur||a.currentTime||0),pct=dur?Math.min(100,cur/dur*100):0;if(p)p.style.width=pct+'%';if(t)t.textContent=`${fmtT(cur)} / ${fmtT(dur||NaN)}`;if(ab)ab.setAttribute('aria-valuenow',Math.round(pct));if(b){const on=!a.paused&&!a.ended;b.innerHTML=ic(on?'pause':'play');b.setAttribute('aria-label',on?'Jeda suara':'Putar suara')}};
-const tickAu=()=>{const a=AU.el;if(!a||a.paused||a.ended){AU.raf=0;return}syncAu(a);AU.raf=requestAnimationFrame(tickAu)};
-const stopAu=()=>{clearInterval(AU.t);AU.t=0;cancelAnimationFrame(AU.raf);AU.raf=0;if(AU.el){AU.el.pause();try{AU.el.currentTime=0}catch(e){}AU.el=null}};
-const initAu=()=>{const a=$('#au'),ab=$('#ab');if(!a)return;AU.el=a;const s=()=>syncAu(a);a.addEventListener('loadedmetadata',s);a.addEventListener('durationchange',s);a.addEventListener('timeupdate',s);a.addEventListener('play',()=>{s();cancelAnimationFrame(AU.raf);AU.raf=requestAnimationFrame(tickAu)});a.addEventListener('pause',()=>{cancelAnimationFrame(AU.raf);AU.raf=0;s()});a.addEventListener('ended',()=>{cancelAnimationFrame(AU.raf);AU.raf=0;a.currentTime=0;s()});a.addEventListener('error',()=>{cancelAnimationFrame(AU.raf);AU.raf=0;s();const m=$('#as'),t=$('#at');if(m)m.textContent='Berkas suara tidak dapat dimuat.';if(t)t.textContent='--:-- / --:--'});if(ab)ab.addEventListener('keydown',e=>{if(!isFinite(a.duration)||!a.duration)return;const step=Math.max(1,Math.min(5,a.duration*0.1));if(e.key=='ArrowRight'||e.key=='ArrowUp'){e.preventDefault();a.currentTime=Math.min(a.duration,a.currentTime+step);s()}else if(e.key=='ArrowLeft'||e.key=='ArrowDown'){e.preventDefault();a.currentTime=Math.max(0,a.currentTime-step);s()}else if(e.key=='Home'){e.preventDefault();a.currentTime=0;s()}else if(e.key=='End'){e.preventDefault();a.currentTime=a.duration;s()}});if(a.readyState>=1)s()};
-=======
->>>>>>> dac6996d8aeb99c14bb61545fa58c6769d4cf8f3:public/js/app.js
 const zid=()=>location.hash.slice(6);
 const rf=()=>{['k','s','h','z'].forEach(f=>E[f].clear());E.tab='semua';E.n=12};
 const A={
@@ -22,20 +13,7 @@ tab:v=>{E.tab=v;E.n=12;paint()},cls:v=>{E.k.has(v)?E.k.delete(v):E.k.add(v);E.n=
 rm:v=>{const[f,x]=v.split('|');E[f].delete(x);paint()},rst:()=>{['k','s','h','z'].forEach(f=>E[f].clear());E.q='';E.tab='semua';const i=$('#eq');if(i)i.value='';paint();toast('Filter sudah direset.')},more:()=>{E.n+=12;paint()},
 tip:(v,b)=>{const t=$('#tip');t.hidden=!t.hidden;b.setAttribute('aria-expanded',!t.hidden)},
 tabd:(v,b)=>{const r=b.closest('[data-tabs]');$$('[role=tab]',r).forEach(t=>{const on=t==b;t.setAttribute('aria-selected',on);t.className=TC(on)});$$('[role=tabpanel]',r).forEach((p,i)=>p.hidden=i!=v)},
-<<<<<<< HEAD:js/app.js
-aud:(v,b)=>{if(v){const a=$('#au');if(!a)return;AU.el=a;if(a.paused){if(a.ended||(isFinite(a.duration)&&a.duration>0&&a.currentTime>=a.duration))a.currentTime=0;const pr=a.play();if(pr&&pr.catch)pr.catch(()=>{syncAu(a);toast('Berkas suara gagal diputar.','peringatan')})}else a.pause();return}if(AU.t){stopAu();b.innerHTML=ic('play');b.setAttribute('aria-label','Putar suara');return}b.innerHTML=ic('pause');b.setAttribute('aria-label','Jeda suara');AU.t=setInterval(()=>{AU.s++;if(AU.s>18){AU.s=0;stopAu();b.innerHTML=ic('play');b.setAttribute('aria-label','Putar suara')}const p=$('#ap'),t=$('#at');if(p)p.style.width=AU.s/18*100+'%';if(t)t.textContent='00:'+String(AU.s).padStart(2,'0')+' / 00:18'},1000)},
-aus:(v,b,e)=>{const a=$('#au');if(!a||!isFinite(a.duration)||!a.duration)return;const r=b.getBoundingClientRect();if(!r.width)return;a.currentTime=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*a.duration;syncAu(a)},
-ff:()=>{FI=(FI+1)%FK.length;$('#ff').innerHTML=ffh()},
-pz:v=>{location.hash=M.s==v?'peta':'peta-'+v},
-mf:v=>{M.f=v;const s=$('#msvg');if(s)s.dataset.f=v;$$('[data-a=mf]').forEach(b=>{const on=b.dataset.v==v;b.setAttribute('aria-pressed',on);b.className=chip(on)});$('#ml').innerHTML=ml()},
-pf:v=>{const f=FAC[+v],g=$(`#msvg .fac[data-fi="${v}"]`);M.off.delete(+v);if(g)g.style.display='';PM.fly({x:f.x-250,y:f.y-167,w:500});if(g){g.classList.remove('pulse');void g.getBoundingClientRect();g.classList.add('pulse')}},
-pl:(v,b)=>{const i=+v;M.off.has(i)?M.off.delete(i):M.off.add(i);const on=!M.off.has(i),g=$(`#msvg .fac[data-fi="${i}"]`);if(g)g.style.display=on?'':'none';b.setAttribute('aria-pressed',on);b.className=chip(on)+' inline-flex items-center gap-1.5'},
-fs:()=>{const w=$('#mapw');try{(document.fullscreenElement?document.exitFullscreen():w.requestFullscreen()).catch(()=>{})}catch(e){}},
-zm:v=>{if(v=='0')PM.fly(FULL);else PM.zoom(v=='+'?.7:1/.7)},
-dl:()=>{try{const c=$('#msvg').cloneNode(true);c.setAttribute('viewBox','0 0 1200 800');c.setAttribute('width','1200');c.setAttribute('height','800');c.removeAttribute('class');c.removeAttribute('style');const s=new XMLSerializer().serializeToString(c),u=URL.createObjectURL(new Blob([s],{type:'image/svg+xml'})),b=document.createElement('a');b.href=u;b.download='peta-zooniverse.svg';b.click();setTimeout(()=>URL.revokeObjectURL(u),1000);toast('Peta diunduh sebagai SVG.','berhasil')}catch(e){toast('Peta belum bisa diunduh. Coba lagi.','peringatan')}},
-=======
 ff:()=>{if(!FK.length)return;FI=(FI+1)%FK.length;$('#ff').innerHTML=ffh()},
->>>>>>> dac6996d8aeb99c14bb61545fa58c6769d4cf8f3:public/js/app.js
 fq:v=>{const i=zid();ZF[i]=ZF[i]==v?'':v;route(1)},
 cat:v=>{C.cat=v;C.n=2;$('#cp').innerHTML=cp();$$('[data-a=cat]').forEach(b=>{const on=b.dataset.v==v;b.setAttribute('aria-pressed',on);b.className=chip(on)})},cmore:()=>{C.n+=3;$('#cp').innerHTML=cp()},
 gl:v=>{const d=$(`details[data-l="${v}"]`);if(d){d.open=true;d.scrollIntoView({block:'center'})}},
